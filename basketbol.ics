@@ -1,0 +1,1086 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//fenerbahce-ics//Basketbol 2026-27//TR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Fenerbahçe Basketbol 2026-27
+X-WR-TIMEZONE:Europe/Berlin
+X-WR-CALDESC:Fenerbahçe erkek basketbol – EuroLeague\, Süper Lig\, kupa
+ lar
+REFRESH-INTERVAL;VALUE=DURATION:PT1H
+X-PUBLISHED-TTL:PT1H
+BEGIN:VEVENT
+UID:mk-dldg738b03tm0smr49nh84k4@fenerbahce-ics
+DTSTAMP:20261203T182058Z
+DTSTART:20260922T170000Z
+DTEND:20260922T190000Z
+SUMMARY:✅ Fenerbahçe Tarfin 72-59 Beşiktaş Fuzul
+DESCRIPTION:Turnuva: Cumhurbaşkanlığı Kupası\nBaşlama: 22.09.2026 19:
+ 00 Almanya (20:00 TSİ)\nSkor: Fenerbahçe Tarfin 72-59 Beşiktaş Fuzul\n
+ https://www.mackolik.com/basketbol/mac/fenerbah%C3%A7e-tarfin-vs-be%C5%9Fi
+ kta%C5%9F-fuzul/dldg738b03tm0smr49nh84k4
+CATEGORIES:Cumhurbaşkanlığı Kupası
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://www.mackolik.com/basketbol/mac/fenerbah%C3%A7e-tarfin-vs-be%C5%
+ 9Fikta%C5%9F-fuzul/dldg738b03tm0smr49nh84k4
+END:VEVENT
+BEGIN:VEVENT
+UID:el-E2026_9@fenerbahce-ics
+DTSTAMP:20261203T182058Z
+DTSTART:20260925T174500Z
+DTEND:20260925T194500Z
+SUMMARY:✅ Fenerbahçe Tarfin 78-68 Virtus Bologna
+DESCRIPTION:Turnuva: EuroLeague – 1. hafta\nBaşlama: 25.09.2026 19:45 Al
+ manya (20:45 TSİ)\nSkor: Fenerbahçe Tarfin 78-68 Virtus Bologna\nSalon: 
+ Ülker Spor ve Etkinlik Salonu
+CATEGORIES:EuroLeague
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+LOCATION:Ülker Spor ve Etkinlik Salonu\, Barbaros Mah. Ihlamur Sok. Batı 
+ Ataşehir\, 34764 Istanbul\, Turkiye 
+END:VEVENT
+BEGIN:VEVENT
+UID:mk-cz7xffkb16w7sl2nq99wybcic@fenerbahce-ics
+DTSTAMP:20261203T182058Z
+DTSTART:20260927T150000Z
+DTEND:20260927T170000Z
+SUMMARY:❌ Bahçeşehir Koleji 98-83 Fenerbahçe Tarfin
+DESCRIPTION:Turnuva: Basketbol Süper Ligi\nBaşlama: 27.09.2026 17:00 Alma
+ nya (18:00 TSİ)\nSkor: Bahçeşehir Koleji 98-83 Fenerbahçe Tarfin\nhttp
+ s://www.mackolik.com/basketbol/mac/bah%C3%A7e%C5%9Fehir-koleji-vs-fenerbah
+ %C3%A7e-tarfin/cz7xffkb16w7sl2nq99wybcic
+CATEGORIES:Basketbol Süper Ligi
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+LOCATION:İstanbul
+URL:https://www.mackolik.com/basketbol/mac/bah%C3%A7e%C5%9Fehir-koleji-vs-f
+ enerbah%C3%A7e-tarfin/cz7xffkb16w7sl2nq99wybcic
+END:VEVENT
+BEGIN:VEVENT
+UID:el-E2026_17@fenerbahce-ics
+DTSTAMP:20261203T182058Z
+DTSTART:20260929T174500Z
+DTEND:20260929T194500Z
+SUMMARY:✅ Fenerbahçe Tarfin 100-76 Bayern Münih
+DESCRIPTION:Turnuva: EuroLeague – 2. hafta\nBaşlama: 29.09.2026 19:45 Al
+ manya (20:45 TSİ)\nSkor: Fenerbahçe Tarfin 100-76 Bayern Münih\nSalon: 
+ Ülker Spor ve Etkinlik Salonu
+CATEGORIES:EuroLeague
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+LOCATION:Ülker Spor ve Etkinlik Salonu\, Barbaros Mah. Ihlamur Sok. Batı 
+ Ataşehir\, 34764 Istanbul\, Turkiye 
+END:VEVENT
+BEGIN:VEVENT
+UID:el-E2026_29@fenerbahce-ics
+DTSTAMP:20261203T182058Z
+DTSTART:20261002T174500Z
+DTEND:20261002T194500Z
+SUMMARY:✅ Fenerbahçe Tarfin 76-66 Dubai Basketball
+DESCRIPTION:Turnuva: EuroLeague – 3. hafta\nBaşlama: 02.10.2026 19:45 Al
+ manya (20:45 TSİ)\nSkor: Fenerbahçe Tarfin 76-66 Dubai Basketball\nSalon
+ : Ülker Spor ve Etkinlik Salonu
+CATEGORIES:EuroLeague
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+LOCATION:Ülker Spor ve Etkinlik Salonu\, Barbaros Mah. Ihlamur Sok. Batı 
+ Ataşehir\, 34764 Istanbul\, Turkiye 
+END:VEVENT
+BEGIN:VEVENT
+UID:mk-d8hj68c0n3hu1r63onw6xvi1g@fenerbahce-ics
+DTSTAMP:20261203T182058Z
+DTSTART:20261004T123000Z
+DTEND:20261004T143000Z
+SUMMARY:✅ Fenerbahçe Tarfin 85-84 Biotekno Körfez Basket
+DESCRIPTION:Turnuva: Basketbol Süper Ligi\nBaşlama: 04.10.2026 14:30 Alma
+ nya (15:30 TSİ)\nSkor: Fenerbahçe Tarfin 85-84 Biotekno Körfez Basket\n
+ Salon: Ülker Spor ve Etkinlik Salonu\nhttps://www.mackolik.com/basketbol/
+ mac/fenerbah%C3%A7e-tarfin-vs-biotekno-k%C3%B6rfez-basket/d8hj68c0n3hu1r63
+ onw6xvi1g
+CATEGORIES:Basketbol Süper Ligi
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+LOCATION:Ülker Spor ve Etkinlik Salonu\, İstanbul
+URL:https://www.mackolik.com/basketbol/mac/fenerbah%C3%A7e-tarfin-vs-biotek
+ no-k%C3%B6rfez-basket/d8hj68c0n3hu1r63onw6xvi1g
+END:VEVENT
+BEGIN:VEVENT
+UID:el-E2026_36@fenerbahce-ics
+DTSTAMP:20261203T182058Z
+DTSTART:20261008T181500Z
+DTEND:20261008T201500Z
+SUMMARY:❌ Panathinaikos 92-74 Fenerbahçe Tarfin
+DESCRIPTION:Turnuva: EuroLeague – 4. hafta\nBaşlama: 08.10.2026 20:15 Al
+ manya (21:15 TSİ)\nSkor: Panathinaikos 92-74 Fenerbahçe Tarfin\nSalon: T
+ elekom Center Athens
+CATEGORIES:EuroLeague
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+LOCATION:Telekom Center Athens\, 37 Kifisias Avenue\, 15123 Marousi
+END:VEVENT
+BEGIN:VEVENT
+UID:mk-dd5gxarc2pj6op088qd127tas@fenerbahce-ics
+DTSTAMP:20261203T182058Z
+DTSTART:20261010T173000Z
+DTEND:20261010T193000Z
+SUMMARY:✅ Glint Çayırova Bld. 85-100 Fenerbahçe Tarfin
+DESCRIPTION:Turnuva: Basketbol Süper Ligi\nBaşlama: 10.10.2026 19:30 Alma
+ nya (20:30 TSİ)\nSkor: Glint Çayırova Bld. 85-100 Fenerbahçe Tarfin\nh
+ ttps://www.mackolik.com/basketbol/mac/glint-%C3%A7ay%C4%B1rova-bld-vs-fene
+ rbah%C3%A7e-tarfin/dd5gxarc2pj6op088qd127tas
+CATEGORIES:Basketbol Süper Ligi
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+LOCATION:Çayırova\, Kocaeli
+URL:https://www.mackolik.com/basketbol/mac/glint-%C3%A7ay%C4%B1rova-bld-vs-
+ fenerbah%C3%A7e-tarfin/dd5gxarc2pj6op088qd127tas
+END:VEVENT
+BEGIN:VEVENT
+UID:el-E2026_46@fenerbahce-ics
+DTSTAMP:20261203T182058Z
+DTSTART:20261013T174500Z
+DTEND:20261013T194500Z
+SUMMARY:✅ Fenerbahçe Tarfin 99-80 Žalgiris
+DESCRIPTION:Turnuva: EuroLeague – 5. hafta\nBaşlama: 13.10.2026 19:45 Al
+ manya (20:45 TSİ)\nSkor: Fenerbahçe Tarfin 99-80 Žalgiris\nSalon: Ülke
+ r Spor ve Etkinlik Salonu
+CATEGORIES:EuroLeague
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+LOCATION:Ülker Spor ve Etkinlik Salonu\, Barbaros Mah. Ihlamur Sok. Batı 
+ Ataşehir\, 34764 Istanbul\, Turkiye 
+END:VEVENT
+BEGIN:VEVENT
+UID:el-E2026_54@fenerbahce-ics
+DTSTAMP:20261203T182058Z
+DTSTART:20261015T174500Z
+DTEND:20261015T194500Z
+SUMMARY:✅ Fenerbahçe Tarfin 74-65 Partizan
+DESCRIPTION:Turnuva: EuroLeague – 6. hafta\nBaşlama: 15.10.2026 19:45 Al
+ manya (20:45 TSİ)\nSkor: Fenerbahçe Tarfin 74-65 Partizan\nSalon: Ülker
+  Spor ve Etkinlik Salonu
+CATEGORIES:EuroLeague
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+LOCATION:Ülker Spor ve Etkinlik Salonu\, Barbaros Mah. Ihlamur Sok. Batı 
+ Ataşehir\, 34764 Istanbul\, Turkiye 
+END:VEVENT
+BEGIN:VEVENT
+UID:mk-dh96p85aidd68lmegrqx0pn9w@fenerbahce-ics
+DTSTAMP:20261203T182058Z
+DTSTART:20261018T123000Z
+DTEND:20261018T143000Z
+SUMMARY:❌ Fenerbahçe Tarfin 77-82 Aliağa Petkim
+DESCRIPTION:Turnuva: Basketbol Süper Ligi\nBaşlama: 18.10.2026 14:30 Alma
+ nya (15:30 TSİ)\nSkor: Fenerbahçe Tarfin 77-82 Aliağa Petkim\nSalon: Ü
+ lker Spor ve Etkinlik Salonu\nhttps://www.mackolik.com/basketbol/mac/fener
+ bah%C3%A7e-tarfin-vs-alia%C4%9Fa-petkim/dh96p85aidd68lmegrqx0pn9w
+CATEGORIES:Basketbol Süper Ligi
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+LOCATION:Ülker Spor ve Etkinlik Salonu\, İstanbul
+URL:https://www.mackolik.com/basketbol/mac/fenerbah%C3%A7e-tarfin-vs-alia%C
+ 4%9Fa-petkim/dh96p85aidd68lmegrqx0pn9w
+END:VEVENT
+BEGIN:VEVENT
+UID:el-E2026_70@fenerbahce-ics
+DTSTAMP:20261203T182058Z
+DTSTART:20261023T181500Z
+DTEND:20261023T201500Z
+SUMMARY:✅ Olympiakos 61-64 Fenerbahçe Tarfin
+DESCRIPTION:Turnuva: EuroLeague – 7. hafta\nBaşlama: 23.10.2026 20:15 Al
+ manya (21:15 TSİ)\nSkor: Olympiakos 61-64 Fenerbahçe Tarfin\nSalon: Sune
+ l Arena
+CATEGORIES:EuroLeague
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+LOCATION:Sunel Arena\, Konstantinoupoleos 59\, Ano Liosia\, 13342 Athens\, 
+ Greece
+END:VEVENT
+BEGIN:VEVENT
+UID:mk-dmjjvcaydgxo61pwz68w7yxp0@fenerbahce-ics
+DTSTAMP:20261203T182058Z
+DTSTART:20261025T123000Z
+DTEND:20261025T143000Z
+SUMMARY:✅ Karşıyaka 72-97 Fenerbahçe Tarfin
+DESCRIPTION:Turnuva: Basketbol Süper Ligi\nBaşlama: 25.10.2026 13:30 Alma
+ nya (15:30 TSİ)\nSkor: Karşıyaka 72-97 Fenerbahçe Tarfin\nhttps://www.
+ mackolik.com/basketbol/mac/kar%C5%9F%C4%B1yaka-vs-fenerbah%C3%A7e-tarfin/d
+ mjjvcaydgxo61pwz68w7yxp0
+CATEGORIES:Basketbol Süper Ligi
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+LOCATION:İzmir
+URL:https://www.mackolik.com/basketbol/mac/kar%C5%9F%C4%B1yaka-vs-fenerbah%
+ C3%A7e-tarfin/dmjjvcaydgxo61pwz68w7yxp0
+END:VEVENT
+BEGIN:VEVENT
+UID:el-E2026_75@fenerbahce-ics
+DTSTAMP:20261203T182058Z
+DTSTART:20261027T193000Z
+DTEND:20261027T213000Z
+SUMMARY:❌ Valencia Basket 86-78 Fenerbahçe Tarfin
+DESCRIPTION:Turnuva: EuroLeague – 8. hafta\nBaşlama: 27.10.2026 20:30 Al
+ manya (22:30 TSİ)\nSkor: Valencia Basket 86-78 Fenerbahçe Tarfin\nSalon:
+  Roig Arena
+CATEGORIES:EuroLeague
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+LOCATION:Roig Arena\, C/ del Bomber Ramon Duart\, 12\, Quatre Carreres\, 46
+ 013 Valencia 
+END:VEVENT
+BEGIN:VEVENT
+UID:el-E2026_83@fenerbahce-ics
+DTSTAMP:20261203T182058Z
+DTSTART:20261029T194500Z
+DTEND:20261029T214500Z
+SUMMARY:❌ Real Madrid 95-76 Fenerbahçe Tarfin
+DESCRIPTION:Turnuva: EuroLeague – 9. hafta\nBaşlama: 29.10.2026 20:45 Al
+ manya (22:45 TSİ)\nSkor: Real Madrid 95-76 Fenerbahçe Tarfin\nSalon: Mov
+ istar Arena
+CATEGORIES:EuroLeague
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+LOCATION:Movistar Arena\, Avenida de Felipe II 1\, 28009\, Madrid
+END:VEVENT
+BEGIN:VEVENT
+UID:mk-dq1oaypayominxr7nvgwzkduc@fenerbahce-ics
+DTSTAMP:20261203T182058Z
+DTSTART:20261101T123000Z
+DTEND:20261101T143000Z
+SUMMARY:✅ Fenerbahçe Tarfin 88-77 Tofaş
+DESCRIPTION:Turnuva: Basketbol Süper Ligi\nBaşlama: 01.11.2026 13:30 Alma
+ nya (15:30 TSİ)\nSkor: Fenerbahçe Tarfin 88-77 Tofaş\nSalon: Ülker Spo
+ r ve Etkinlik Salonu\nhttps://www.mackolik.com/basketbol/mac/fenerbah%C3%A
+ 7e-tarfin-vs-tofa%C5%9F/dq1oaypayominxr7nvgwzkduc
+CATEGORIES:Basketbol Süper Ligi
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+LOCATION:Ülker Spor ve Etkinlik Salonu\, İstanbul
+URL:https://www.mackolik.com/basketbol/mac/fenerbah%C3%A7e-tarfin-vs-tofa%C
+ 5%9F/dq1oaypayominxr7nvgwzkduc
+END:VEVENT
+BEGIN:VEVENT
+UID:el-E2026_92@fenerbahce-ics
+DTSTAMP:20261203T182058Z
+DTSTART:20261105T180000Z
+DTEND:20261105T200000Z
+SUMMARY:✅ Fenerbahçe Tarfin 84-65 Baskonia
+DESCRIPTION:Turnuva: EuroLeague – 10. hafta\nBaşlama: 05.11.2026 19:00 A
+ lmanya (21:00 TSİ)\nSkor: Fenerbahçe Tarfin 84-65 Baskonia\nSalon: Ülke
+ r Spor ve Etkinlik Salonu
+CATEGORIES:EuroLeague
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+LOCATION:Ülker Spor ve Etkinlik Salonu\, Barbaros Mah. Ihlamur Sok. Batı 
+ Ataşehir\, 34764 Istanbul\, Turkiye 
+END:VEVENT
+BEGIN:VEVENT
+UID:mk-dvwn4yknjnajld6bshetoz310@fenerbahce-ics
+DTSTAMP:20261203T182058Z
+DTSTART:20261107T173000Z
+DTEND:20261107T193000Z
+SUMMARY:✅ Bursaspor 59-78 Fenerbahçe Tarfin
+DESCRIPTION:Turnuva: Basketbol Süper Ligi\nBaşlama: 07.11.2026 18:30 Alma
+ nya (20:30 TSİ)\nSkor: Bursaspor 59-78 Fenerbahçe Tarfin\nhttps://www.ma
+ ckolik.com/basketbol/mac/bursaspor-vs-fenerbah%C3%A7e-tarfin/dvwn4yknjnajl
+ d6bshetoz310
+CATEGORIES:Basketbol Süper Ligi
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+LOCATION:Bursa
+URL:https://www.mackolik.com/basketbol/mac/bursaspor-vs-fenerbah%C3%A7e-tar
+ fin/dvwn4yknjnajld6bshetoz310
+END:VEVENT
+BEGIN:VEVENT
+UID:el-E2026_101@fenerbahce-ics
+DTSTAMP:20261203T182058Z
+DTSTART:20261111T194500Z
+DTEND:20261111T214500Z
+SUMMARY:❌ Paris Basketball 111-109 Fenerbahçe Tarfin
+DESCRIPTION:Turnuva: EuroLeague – 11. hafta\nBaşlama: 11.11.2026 20:45 A
+ lmanya (22:45 TSİ)\nSkor: Paris Basketball 111-109 Fenerbahçe Tarfin\nSa
+ lon: Accor Arena
+CATEGORIES:EuroLeague
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+LOCATION:Accor Arena
+END:VEVENT
+BEGIN:VEVENT
+UID:mk-dytt5spimjnbyu2exm383mkus@fenerbahce-ics
+DTSTAMP:20261203T182058Z
+DTSTART:20261115T173000Z
+DTEND:20261115T193000Z
+SUMMARY:✅ Fenerbahçe Tarfin 77-75 Anadolu Efes
+DESCRIPTION:Turnuva: Basketbol Süper Ligi\nBaşlama: 15.11.2026 18:30 Alma
+ nya (20:30 TSİ)\nSkor: Fenerbahçe Tarfin 77-75 Anadolu Efes\nSalon: Ülk
+ er Spor ve Etkinlik Salonu\nhttps://www.mackolik.com/basketbol/mac/fenerba
+ h%C3%A7e-tarfin-vs-anadolu-efes/dytt5spimjnbyu2exm383mkus
+CATEGORIES:Basketbol Süper Ligi
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+LOCATION:Ülker Spor ve Etkinlik Salonu\, İstanbul
+URL:https://www.mackolik.com/basketbol/mac/fenerbah%C3%A7e-tarfin-vs-anadol
+ u-efes/dytt5spimjnbyu2exm383mkus
+END:VEVENT
+BEGIN:VEVENT
+UID:el-E2026_117@fenerbahce-ics
+DTSTAMP:20261203T182058Z
+DTSTART:20261117T180000Z
+DTEND:20261117T200000Z
+SUMMARY:✅ Fenerbahçe Tarfin 115-81 ASVEL
+DESCRIPTION:Turnuva: EuroLeague – 12. hafta\nBaşlama: 17.11.2026 19:00 A
+ lmanya (21:00 TSİ)\nSkor: Fenerbahçe Tarfin 115-81 ASVEL\nSalon: Ülker 
+ Spor ve Etkinlik Salonu
+CATEGORIES:EuroLeague
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+LOCATION:Ülker Spor ve Etkinlik Salonu\, Barbaros Mah. Ihlamur Sok. Batı 
+ Ataşehir\, 34764 Istanbul\, Turkiye 
+END:VEVENT
+BEGIN:VEVENT
+UID:el-E2026_123@fenerbahce-ics
+DTSTAMP:20261203T182058Z
+DTSTART:20261119T193000Z
+DTEND:20261119T213000Z
+SUMMARY:❌ Olimpia Milano 78-70 Fenerbahçe Tarfin
+DESCRIPTION:Turnuva: EuroLeague – 13. hafta\nBaşlama: 19.11.2026 20:30 A
+ lmanya (22:30 TSİ)\nSkor: Olimpia Milano 78-70 Fenerbahçe Tarfin\nSalon:
+  Unipol Forum
+CATEGORIES:EuroLeague
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+LOCATION:Unipol Forum\, Via G. Di Vittorio 6\, 20090 Assago
+END:VEVENT
+BEGIN:VEVENT
+UID:mk-e58e5z6wlqss2uqeq6k9md8gk@fenerbahce-ics
+DTSTAMP:20261203T182058Z
+DTSTART:20261122T173000Z
+DTEND:20261122T193000Z
+SUMMARY:❌ Beşiktaş Fuzul 92-88 Fenerbahçe Tarfin
+DESCRIPTION:Turnuva: Basketbol Süper Ligi\nBaşlama: 22.11.2026 18:30 Alma
+ nya (20:30 TSİ)\nSkor: Beşiktaş Fuzul 92-88 Fenerbahçe Tarfin\nhttps:/
+ /www.mackolik.com/basketbol/mac/be%C5%9Fikta%C5%9F-fuzul-vs-fenerbah%C3%A7
+ e-tarfin/e58e5z6wlqss2uqeq6k9md8gk
+CATEGORIES:Basketbol Süper Ligi
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+LOCATION:İstanbul
+URL:https://www.mackolik.com/basketbol/mac/be%C5%9Fikta%C5%9F-fuzul-vs-fene
+ rbah%C3%A7e-tarfin/e58e5z6wlqss2uqeq6k9md8gk
+END:VEVENT
+BEGIN:VEVENT
+UID:el-E2026_133@fenerbahce-ics
+DTSTAMP:20261203T182058Z
+DTSTART:20261124T200000Z
+DTEND:20261124T220000Z
+SUMMARY:✅ FC Barcelona 77-83 Fenerbahçe Tarfin
+DESCRIPTION:Turnuva: EuroLeague – 14. hafta\nBaşlama: 24.11.2026 21:00 A
+ lmanya (23:00 TSİ)\nSkor: FC Barcelona 77-83 Fenerbahçe Tarfin\nSalon: P
+ alau Blaugrana
+CATEGORIES:EuroLeague
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+LOCATION:Palau Blaugrana\, Aristides Maillol Av S/N\, 08028 Barcelona
+END:VEVENT
+BEGIN:VEVENT
+UID:el-E2026_144@fenerbahce-ics
+DTSTAMP:20261203T182058Z
+DTSTART:20261203T174500Z
+DTEND:20261203T194500Z
+SUMMARY:🔴 Fenerbahçe Tarfin 34-28 Kızılyıldız
+DESCRIPTION:Turnuva: EuroLeague – 15. hafta\nBaşlama: 03.12.2026 18:45 A
+ lmanya (20:45 TSİ)\nSkor: Fenerbahçe Tarfin 34-28 Kızılyıldız\nSalon
+ : Ülker Spor ve Etkinlik Salonu
+CATEGORIES:EuroLeague
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+LOCATION:Ülker Spor ve Etkinlik Salonu\, Barbaros Mah. Ihlamur Sok. Batı 
+ Ataşehir\, 34764 Istanbul\, Turkiye 
+END:VEVENT
+BEGIN:VEVENT
+UID:mk-e7kmwiswl7o55jghpezdsv40k@fenerbahce-ics
+DTSTAMP:20261203T182058Z
+DTSTART:20261206T100000Z
+DTEND:20261206T120000Z
+SUMMARY:🏀 Fenerbahçe Tarfin - Trabzonspor
+DESCRIPTION:Turnuva: Basketbol Süper Ligi\nBaşlama: 06.12.2026 11:00 Alma
+ nya (13:00 TSİ)\nSalon: Ülker Spor ve Etkinlik Salonu\nhttps://www.macko
+ lik.com/basketbol/mac/fenerbah%C3%A7e-tarfin-vs-trabzonspor/e7kmwiswl7o55j
+ ghpezdsv40k
+CATEGORIES:Basketbol Süper Ligi
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+LOCATION:Ülker Spor ve Etkinlik Salonu\, İstanbul
+URL:https://www.mackolik.com/basketbol/mac/fenerbah%C3%A7e-tarfin-vs-trabzo
+ nspor/e7kmwiswl7o55jghpezdsv40k
+END:VEVENT
+BEGIN:VEVENT
+UID:el-E2026_155@fenerbahce-ics
+DTSTAMP:20261203T182058Z
+DTSTART:20261210T174500Z
+DTEND:20261210T194500Z
+SUMMARY:🏀 Fenerbahçe Tarfin - Anadolu Efes
+DESCRIPTION:Turnuva: EuroLeague – 16. hafta\nBaşlama: 10.12.2026 18:45 A
+ lmanya (20:45 TSİ)\nSalon: Ülker Spor ve Etkinlik Salonu
+CATEGORIES:EuroLeague
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+LOCATION:Ülker Spor ve Etkinlik Salonu\, Barbaros Mah. Ihlamur Sok. Batı 
+ Ataşehir\, 34764 Istanbul\, Turkiye 
+END:VEVENT
+BEGIN:VEVENT
+UID:mk-eemm35tqemk8qmgijpzmfcdg4@fenerbahce-ics
+DTSTAMP:20261203T182058Z
+DTSTART:20261212T100000Z
+DTEND:20261212T120000Z
+SUMMARY:🏀 Pizza Bulls Bordo BK - Fenerbahçe Tarfin
+DESCRIPTION:Turnuva: Basketbol Süper Ligi\nBaşlama: 12.12.2026 11:00 Alma
+ nya (13:00 TSİ)\nSalon: Bandırma 17 Eylül Üniversitesi Spor Salonu\nht
+ tps://www.mackolik.com/basketbol/mac/pizza-bulls-bordo-bk-vs-fenerbah%C3%A
+ 7e-tarfin/eemm35tqemk8qmgijpzmfcdg4
+CATEGORIES:Basketbol Süper Ligi
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+LOCATION:Bandırma 17 Eylül Üniversitesi Spor Salonu\, Bandırma
+URL:https://www.mackolik.com/basketbol/mac/pizza-bulls-bordo-bk-vs-fenerbah
+ %C3%A7e-tarfin/eemm35tqemk8qmgijpzmfcdg4
+END:VEVENT
+BEGIN:VEVENT
+UID:el-E2026_164@fenerbahce-ics
+DTSTAMP:20261203T182058Z
+DTSTART:20261215T191500Z
+DTEND:20261215T211500Z
+SUMMARY:🏀 Fenerbahçe Tarfin - Hapoel Tel Aviv
+DESCRIPTION:Turnuva: EuroLeague – 17. hafta\nBaşlama: 15.12.2026 20:15 A
+ lmanya (22:15 TSİ)\nSalon: BMW Park
+CATEGORIES:EuroLeague
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+LOCATION:BMW Park\, Grasweg 74\, 81373 Munich
+END:VEVENT
+BEGIN:VEVENT
+UID:el-E2026_173@fenerbahce-ics
+DTSTAMP:20261203T182058Z
+DTSTART:20261217T190000Z
+DTEND:20261217T210000Z
+SUMMARY:🏀 Fenerbahçe Tarfin - Maccabi Tel Aviv
+DESCRIPTION:Turnuva: EuroLeague – 18. hafta\nBaşlama: 17.12.2026 20:00 A
+ lmanya (22:00 TSİ)\nSalon: BMW Park
+CATEGORIES:EuroLeague
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+LOCATION:BMW Park\, Grasweg 74\, 81373 Munich
+END:VEVENT
+BEGIN:VEVENT
+UID:mk-egdtssv8w03ji4w41d6l2entg@fenerbahce-ics
+DTSTAMP:20261203T182058Z
+DTSTART:20261220T123000Z
+DTEND:20261220T143000Z
+SUMMARY:🏀 Fenerbahçe Tarfin - Türk Telekom
+DESCRIPTION:Turnuva: Basketbol Süper Ligi\nBaşlama: 20.12.2026 13:30 Alma
+ nya (15:30 TSİ)\nSalon: Ülker Spor ve Etkinlik Salonu\nhttps://www.macko
+ lik.com/basketbol/mac/fenerbah%C3%A7e-tarfin-vs-t%C3%BCrk-telekom/egdtssv8
+ w03ji4w41d6l2entg
+CATEGORIES:Basketbol Süper Ligi
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+LOCATION:Ülker Spor ve Etkinlik Salonu\, İstanbul
+URL:https://www.mackolik.com/basketbol/mac/fenerbah%C3%A7e-tarfin-vs-t%C3%B
+ Crk-telekom/egdtssv8w03ji4w41d6l2entg
+END:VEVENT
+BEGIN:VEVENT
+UID:el-E2026_181@fenerbahce-ics
+DTSTAMP:20261203T182058Z
+DTSTART:20261222T170000Z
+DTEND:20261222T190000Z
+SUMMARY:🏀 Beşiktaş Fuzul - Fenerbahçe Tarfin
+DESCRIPTION:Turnuva: EuroLeague – 19. hafta\nBaşlama: 22.12.2026 18:00 A
+ lmanya (20:00 TSİ)\nSalon: Turkcell Basketball Development Center
+CATEGORIES:EuroLeague
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+LOCATION:Turkcell Basketball Development Center\, Kazliçesme Mah. 10. Yil 
+ Caddesi No: 2/1 Zeytinburnu / Turkiye
+END:VEVENT
+BEGIN:VEVENT
+UID:mk-enzvke3ewrrcc4esl6m92yxw4@fenerbahce-ics
+DTSTAMP:20261203T182058Z
+DTSTART:20261226T190000Z
+DTEND:20261226T210000Z
+SUMMARY:🏀 Yukatel Denizli Basket - Fenerbahçe Tarfin (saat belli değil
+ )
+DESCRIPTION:Turnuva: Basketbol Süper Ligi\nTarih: 26.12.2026 – saat hen
+ üz açıklanmadı\; takvimde geçici olarak 20:00 (Almanya) gösteriliyor
+ \, açıklanınca otomatik düzelir\nhttps://www.mackolik.com/basketbol/ma
+ c/yukatel-denizli-basket-vs-fenerbah%C3%A7e-tarfin/enzvke3ewrrcc4esl6m92yx
+ w4
+CATEGORIES:Basketbol Süper Ligi
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+LOCATION:Denizli
+URL:https://www.mackolik.com/basketbol/mac/yukatel-denizli-basket-vs-fenerb
+ ah%C3%A7e-tarfin/enzvke3ewrrcc4esl6m92yxw4
+END:VEVENT
+BEGIN:VEVENT
+UID:el-E2026_193@fenerbahce-ics
+DTSTAMP:20261203T182058Z
+DTSTART:20261229T174500Z
+DTEND:20261229T194500Z
+SUMMARY:🏀 Fenerbahçe Tarfin - Panathinaikos
+DESCRIPTION:Turnuva: EuroLeague – 20. hafta\nBaşlama: 29.12.2026 18:45 A
+ lmanya (20:45 TSİ)\nSalon: Ülker Spor ve Etkinlik Salonu
+CATEGORIES:EuroLeague
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+LOCATION:Ülker Spor ve Etkinlik Salonu\, Barbaros Mah. Ihlamur Sok. Batı 
+ Ataşehir\, 34764 Istanbul\, Turkiye 
+END:VEVENT
+BEGIN:VEVENT
+UID:mk-ep63tha7r3i05l8hpqw5pej9w@fenerbahce-ics
+DTSTAMP:20261203T182058Z
+DTSTART:20270102T190000Z
+DTEND:20270102T210000Z
+SUMMARY:🏀 Fenerbahçe Tarfin - Galatasaray MCT T. (saat belli değil)
+DESCRIPTION:Turnuva: Basketbol Süper Ligi\nTarih: 02.01.2027 – saat hen
+ üz açıklanmadı\; takvimde geçici olarak 20:00 (Almanya) gösteriliyor
+ \, açıklanınca otomatik düzelir\nSalon: Ülker Spor ve Etkinlik Salonu
+ \nhttps://www.mackolik.com/basketbol/mac/fenerbah%C3%A7e-tarfin-vs-galatas
+ aray-mct-t/ep63tha7r3i05l8hpqw5pej9w
+CATEGORIES:Basketbol Süper Ligi
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+LOCATION:Ülker Spor ve Etkinlik Salonu\, İstanbul
+URL:https://www.mackolik.com/basketbol/mac/fenerbah%C3%A7e-tarfin-vs-galata
+ saray-mct-t/ep63tha7r3i05l8hpqw5pej9w
+END:VEVENT
+BEGIN:VEVENT
+UID:el-E2026_204@fenerbahce-ics
+DTSTAMP:20261203T182058Z
+DTSTART:20270107T173000Z
+DTEND:20270107T193000Z
+SUMMARY:🏀 Anadolu Efes - Fenerbahçe Tarfin
+DESCRIPTION:Turnuva: EuroLeague – 21. hafta\nBaşlama: 07.01.2027 18:30 A
+ lmanya (20:30 TSİ)\nSalon: Turkcell Basketball Development Center
+CATEGORIES:EuroLeague
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+LOCATION:Turkcell Basketball Development Center\, Kazliçesme Mah. 10. Yil 
+ Caddesi No: 2/1 Zeytinburnu / Turkiye
+END:VEVENT
+BEGIN:VEVENT
+UID:mk-exajhfr3s67oq58aw9hpg7k7o@fenerbahce-ics
+DTSTAMP:20261203T182058Z
+DTSTART:20270109T190000Z
+DTEND:20270109T210000Z
+SUMMARY:🏀 Esenler Erokspor - Fenerbahçe Tarfin (saat belli değil)
+DESCRIPTION:Turnuva: Basketbol Süper Ligi\nTarih: 09.01.2027 – saat hen
+ üz açıklanmadı\; takvimde geçici olarak 20:00 (Almanya) gösteriliyor
+ \, açıklanınca otomatik düzelir\nhttps://www.mackolik.com/basketbol/ma
+ c/esenler-erokspor-vs-fenerbah%C3%A7e-tarfin/exajhfr3s67oq58aw9hpg7k7o
+CATEGORIES:Basketbol Süper Ligi
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+LOCATION:İstanbul
+URL:https://www.mackolik.com/basketbol/mac/esenler-erokspor-vs-fenerbah%C3%
+ A7e-tarfin/exajhfr3s67oq58aw9hpg7k7o
+END:VEVENT
+BEGIN:VEVENT
+UID:el-E2026_217@fenerbahce-ics
+DTSTAMP:20261203T182058Z
+DTSTART:20270112T160000Z
+DTEND:20270112T180000Z
+SUMMARY:🏀 Dubai Basketball - Fenerbahçe Tarfin
+DESCRIPTION:Turnuva: EuroLeague – 22. hafta\nBaşlama: 12.01.2027 17:00 A
+ lmanya (19:00 TSİ)\nSalon: Coca-Cola Arena
+CATEGORIES:EuroLeague
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+LOCATION:Coca-Cola Arena\, Al Wasl - سٹی واک - Dubai - United Arab Em
+ irates
+END:VEVENT
+BEGIN:VEVENT
+UID:el-E2026_229@fenerbahce-ics
+DTSTAMP:20261203T182058Z
+DTSTART:20270115T194500Z
+DTEND:20270115T214500Z
+SUMMARY:🏀 Partizan - Fenerbahçe Tarfin
+DESCRIPTION:Turnuva: EuroLeague – 23. hafta\nBaşlama: 15.01.2027 20:45 A
+ lmanya (22:45 TSİ)\nSalon: Belgrade Arena
+CATEGORIES:EuroLeague
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+LOCATION:Belgrade Arena\, Bulevar Arsenija Carnojevica 58\, 11070 Belgrade 
+ - Serbia
+END:VEVENT
+BEGIN:VEVENT
+UID:mk-exvfsi0c69bwna5rm37jk16ac@fenerbahce-ics
+DTSTAMP:20261203T182058Z
+DTSTART:20270116T190000Z
+DTEND:20270116T210000Z
+SUMMARY:🏀 Fenerbahçe Tarfin - Bahçeşehir Koleji (saat belli değil)
+DESCRIPTION:Turnuva: Basketbol Süper Ligi\nTarih: 16.01.2027 – saat hen
+ üz açıklanmadı\; takvimde geçici olarak 20:00 (Almanya) gösteriliyor
+ \, açıklanınca otomatik düzelir\nSalon: Ülker Spor ve Etkinlik Salonu
+ \nhttps://www.mackolik.com/basketbol/mac/fenerbah%C3%A7e-tarfin-vs-bah%C3%
+ A7e%C5%9Fehir-koleji/exvfsi0c69bwna5rm37jk16ac
+CATEGORIES:Basketbol Süper Ligi
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+LOCATION:Ülker Spor ve Etkinlik Salonu\, İstanbul
+URL:https://www.mackolik.com/basketbol/mac/fenerbah%C3%A7e-tarfin-vs-bah%C3
+ %A7e%C5%9Fehir-koleji/exvfsi0c69bwna5rm37jk16ac
+END:VEVENT
+BEGIN:VEVENT
+UID:el-E2026_233@fenerbahce-ics
+DTSTAMP:20261203T182058Z
+DTSTART:20270121T174500Z
+DTEND:20270121T194500Z
+SUMMARY:🏀 Fenerbahçe Tarfin - Beşiktaş Fuzul
+DESCRIPTION:Turnuva: EuroLeague – 24. hafta\nBaşlama: 21.01.2027 18:45 A
+ lmanya (20:45 TSİ)\nSalon: Ülker Spor ve Etkinlik Salonu
+CATEGORIES:EuroLeague
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+LOCATION:Ülker Spor ve Etkinlik Salonu\, Barbaros Mah. Ihlamur Sok. Batı 
+ Ataşehir\, 34764 Istanbul\, Turkiye 
+END:VEVENT
+BEGIN:VEVENT
+UID:mk-10vw419r9mlllwc5skfu02dw@fenerbahce-ics
+DTSTAMP:20261203T182058Z
+DTSTART:20270123T190000Z
+DTEND:20270123T210000Z
+SUMMARY:🏀 Biotekno Körfez Basket - Fenerbahçe Tarfin (saat belli deği
+ l)
+DESCRIPTION:Turnuva: Basketbol Süper Ligi\nTarih: 23.01.2027 – saat hen
+ üz açıklanmadı\; takvimde geçici olarak 20:00 (Almanya) gösteriliyor
+ \, açıklanınca otomatik düzelir\nhttps://www.mackolik.com/basketbol/ma
+ c/biotekno-k%C3%B6rfez-basket-vs-fenerbah%C3%A7e-tarfin/10vw419r9mlllwc5sk
+ fu02dw
+CATEGORIES:Basketbol Süper Ligi
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+LOCATION:Körfez\, Kocaeli
+URL:https://www.mackolik.com/basketbol/mac/biotekno-k%C3%B6rfez-basket-vs-f
+ enerbah%C3%A7e-tarfin/10vw419r9mlllwc5skfu02dw
+END:VEVENT
+BEGIN:VEVENT
+UID:el-E2026_249@fenerbahce-ics
+DTSTAMP:20261203T182058Z
+DTSTART:20270129T174500Z
+DTEND:20270129T194500Z
+SUMMARY:🏀 Fenerbahçe Tarfin - Real Madrid
+DESCRIPTION:Turnuva: EuroLeague – 25. hafta\nBaşlama: 29.01.2027 18:45 A
+ lmanya (20:45 TSİ)\nSalon: Ülker Spor ve Etkinlik Salonu
+CATEGORIES:EuroLeague
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+LOCATION:Ülker Spor ve Etkinlik Salonu\, Barbaros Mah. Ihlamur Sok. Batı 
+ Ataşehir\, 34764 Istanbul\, Turkiye 
+END:VEVENT
+BEGIN:VEVENT
+UID:mk-5p8mc15hwtuumitb0ncfy0ic@fenerbahce-ics
+DTSTAMP:20261203T182058Z
+DTSTART:20270130T190000Z
+DTEND:20270130T210000Z
+SUMMARY:🏀 Fenerbahçe Tarfin - Glint Çayırova Bld. (saat belli değil)
+DESCRIPTION:Turnuva: Basketbol Süper Ligi\nTarih: 30.01.2027 – saat hen
+ üz açıklanmadı\; takvimde geçici olarak 20:00 (Almanya) gösteriliyor
+ \, açıklanınca otomatik düzelir\nSalon: Ülker Spor ve Etkinlik Salonu
+ \nhttps://www.mackolik.com/basketbol/mac/fenerbah%C3%A7e-tarfin-vs-glint-%
+ C3%A7ay%C4%B1rova-bld/5p8mc15hwtuumitb0ncfy0ic
+CATEGORIES:Basketbol Süper Ligi
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+LOCATION:Ülker Spor ve Etkinlik Salonu\, İstanbul
+URL:https://www.mackolik.com/basketbol/mac/fenerbah%C3%A7e-tarfin-vs-glint-
+ %C3%A7ay%C4%B1rova-bld/5p8mc15hwtuumitb0ncfy0ic
+END:VEVENT
+BEGIN:VEVENT
+UID:el-E2026_253@fenerbahce-ics
+DTSTAMP:20261203T182058Z
+DTSTART:20270202T193000Z
+DTEND:20270202T213000Z
+SUMMARY:🏀 Baskonia - Fenerbahçe Tarfin
+DESCRIPTION:Turnuva: EuroLeague – 26. hafta\nBaşlama: 02.02.2027 20:30 A
+ lmanya (22:30 TSİ)\nSalon: Buesa Arena
+CATEGORIES:EuroLeague
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+LOCATION:Buesa Arena\, Ctra.  Zurbano s/n\, 01013 Vitoria
+END:VEVENT
+BEGIN:VEVENT
+UID:el-E2026_265@fenerbahce-ics
+DTSTAMP:20261203T182058Z
+DTSTART:20270205T190000Z
+DTEND:20270205T210000Z
+SUMMARY:🏀 ASVEL - Fenerbahçe Tarfin
+DESCRIPTION:Turnuva: EuroLeague – 27. hafta\nBaşlama: 05.02.2027 20:00 A
+ lmanya (22:00 TSİ)\nSalon: Astroballe
+CATEGORIES:EuroLeague
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+LOCATION:Astroballe\, 40/44 Av. Marcel Cerdan\, 69100 Villeurbanne\, France
+END:VEVENT
+BEGIN:VEVENT
+UID:mk-9sfthvxr4ljgi72f2c6bm51w@fenerbahce-ics
+DTSTAMP:20261203T182058Z
+DTSTART:20270206T190000Z
+DTEND:20270206T210000Z
+SUMMARY:🏀 Aliağa Petkim - Fenerbahçe Tarfin (saat belli değil)
+DESCRIPTION:Turnuva: Basketbol Süper Ligi\nTarih: 06.02.2027 – saat hen
+ üz açıklanmadı\; takvimde geçici olarak 20:00 (Almanya) gösteriliyor
+ \, açıklanınca otomatik düzelir\nhttps://www.mackolik.com/basketbol/ma
+ c/alia%C4%9Fa-petkim-vs-fenerbah%C3%A7e-tarfin/9sfthvxr4ljgi72f2c6bm51w
+CATEGORIES:Basketbol Süper Ligi
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+LOCATION:Aliağa\, İzmir
+URL:https://www.mackolik.com/basketbol/mac/alia%C4%9Fa-petkim-vs-fenerbah%C
+ 3%A7e-tarfin/9sfthvxr4ljgi72f2c6bm51w
+END:VEVENT
+BEGIN:VEVENT
+UID:el-E2026_279@fenerbahce-ics
+DTSTAMP:20261203T182058Z
+DTSTART:20270212T174500Z
+DTEND:20270212T194500Z
+SUMMARY:🏀 Fenerbahçe Tarfin - Olimpia Milano
+DESCRIPTION:Turnuva: EuroLeague – 28. hafta\nBaşlama: 12.02.2027 18:45 A
+ lmanya (20:45 TSİ)\nSalon: Ülker Spor ve Etkinlik Salonu
+CATEGORIES:EuroLeague
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+LOCATION:Ülker Spor ve Etkinlik Salonu\, Barbaros Mah. Ihlamur Sok. Batı 
+ Ataşehir\, 34764 Istanbul\, Turkiye 
+END:VEVENT
+BEGIN:VEVENT
+UID:mk-f2ufxgesp1rep2fo8uyuim1g@fenerbahce-ics
+DTSTAMP:20261203T182058Z
+DTSTART:20270213T190000Z
+DTEND:20270213T210000Z
+SUMMARY:🏀 Fenerbahçe Tarfin - Karşıyaka (saat belli değil)
+DESCRIPTION:Turnuva: Basketbol Süper Ligi\nTarih: 13.02.2027 – saat hen
+ üz açıklanmadı\; takvimde geçici olarak 20:00 (Almanya) gösteriliyor
+ \, açıklanınca otomatik düzelir\nSalon: Ülker Spor ve Etkinlik Salonu
+ \nhttps://www.mackolik.com/basketbol/mac/fenerbah%C3%A7e-tarfin-vs-kar%C5%
+ 9F%C4%B1yaka/f2ufxgesp1rep2fo8uyuim1g
+CATEGORIES:Basketbol Süper Ligi
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+LOCATION:Ülker Spor ve Etkinlik Salonu\, İstanbul
+URL:https://www.mackolik.com/basketbol/mac/fenerbah%C3%A7e-tarfin-vs-kar%C5
+ %9F%C4%B1yaka/f2ufxgesp1rep2fo8uyuim1g
+END:VEVENT
+BEGIN:VEVENT
+UID:el-E2026_286@fenerbahce-ics
+DTSTAMP:20261203T182058Z
+DTSTART:20270305T190000Z
+DTEND:20270305T210000Z
+SUMMARY:🏀 Kızılyıldız - Fenerbahçe Tarfin
+DESCRIPTION:Turnuva: EuroLeague – 29. hafta\nBaşlama: 05.03.2027 20:00 A
+ lmanya (22:00 TSİ)\nSalon: Belgrade Arena
+CATEGORIES:EuroLeague
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+LOCATION:Belgrade Arena\, Bulevar Arsenija Carnojevica 58\, 11070 Belgrade 
+ - Serbia
+END:VEVENT
+BEGIN:VEVENT
+UID:mk-ilau4aa0vxadjzxci9x614b8@fenerbahce-ics
+DTSTAMP:20261203T182058Z
+DTSTART:20270306T190000Z
+DTEND:20270306T210000Z
+SUMMARY:🏀 Tofaş - Fenerbahçe Tarfin (saat belli değil)
+DESCRIPTION:Turnuva: Basketbol Süper Ligi\nTarih: 06.03.2027 – saat hen
+ üz açıklanmadı\; takvimde geçici olarak 20:00 (Almanya) gösteriliyor
+ \, açıklanınca otomatik düzelir\nhttps://www.mackolik.com/basketbol/ma
+ c/tofa%C5%9F-vs-fenerbah%C3%A7e-tarfin/ilau4aa0vxadjzxci9x614b8
+CATEGORIES:Basketbol Süper Ligi
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+LOCATION:Bursa
+URL:https://www.mackolik.com/basketbol/mac/tofa%C5%9F-vs-fenerbah%C3%A7e-ta
+ rfin/ilau4aa0vxadjzxci9x614b8
+END:VEVENT
+BEGIN:VEVENT
+UID:el-E2026_296@fenerbahce-ics
+DTSTAMP:20261203T182058Z
+DTSTART:20270309T193000Z
+DTEND:20270309T213000Z
+SUMMARY:🏀 Virtus Bologna - Fenerbahçe Tarfin
+DESCRIPTION:Turnuva: EuroLeague – 30. hafta\nBaşlama: 09.03.2027 20:30 A
+ lmanya (22:30 TSİ)\nSalon: Virtus Arena
+CATEGORIES:EuroLeague
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+LOCATION:Virtus Arena\, Viale della Fiera\, 40128\, Bologna
+END:VEVENT
+BEGIN:VEVENT
+UID:el-E2026_309@fenerbahce-ics
+DTSTAMP:20261203T182058Z
+DTSTART:20270312T174500Z
+DTEND:20270312T194500Z
+SUMMARY:🏀 Fenerbahçe Tarfin - Valencia Basket
+DESCRIPTION:Turnuva: EuroLeague – 31. hafta\nBaşlama: 12.03.2027 18:45 A
+ lmanya (20:45 TSİ)\nSalon: Ülker Spor ve Etkinlik Salonu
+CATEGORIES:EuroLeague
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+LOCATION:Ülker Spor ve Etkinlik Salonu\, Barbaros Mah. Ihlamur Sok. Batı 
+ Ataşehir\, 34764 Istanbul\, Turkiye 
+END:VEVENT
+BEGIN:VEVENT
+UID:mk-og16l6fr7dj985a1hywkobv8@fenerbahce-ics
+DTSTAMP:20261203T182058Z
+DTSTART:20270313T190000Z
+DTEND:20270313T210000Z
+SUMMARY:🏀 Fenerbahçe Tarfin - Bursaspor (saat belli değil)
+DESCRIPTION:Turnuva: Basketbol Süper Ligi\nTarih: 13.03.2027 – saat hen
+ üz açıklanmadı\; takvimde geçici olarak 20:00 (Almanya) gösteriliyor
+ \, açıklanınca otomatik düzelir\nSalon: Ülker Spor ve Etkinlik Salonu
+ \nhttps://www.mackolik.com/basketbol/mac/fenerbah%C3%A7e-tarfin-vs-bursasp
+ or/og16l6fr7dj985a1hywkobv8
+CATEGORIES:Basketbol Süper Ligi
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+LOCATION:Ülker Spor ve Etkinlik Salonu\, İstanbul
+URL:https://www.mackolik.com/basketbol/mac/fenerbah%C3%A7e-tarfin-vs-bursas
+ por/og16l6fr7dj985a1hywkobv8
+END:VEVENT
+BEGIN:VEVENT
+UID:el-E2026_313@fenerbahce-ics
+DTSTAMP:20261203T182058Z
+DTSTART:20270318T174500Z
+DTEND:20270318T194500Z
+SUMMARY:🏀 Fenerbahçe Tarfin - Paris Basketball
+DESCRIPTION:Turnuva: EuroLeague – 32. hafta\nBaşlama: 18.03.2027 18:45 A
+ lmanya (20:45 TSİ)\nSalon: Ülker Spor ve Etkinlik Salonu
+CATEGORIES:EuroLeague
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+LOCATION:Ülker Spor ve Etkinlik Salonu\, Barbaros Mah. Ihlamur Sok. Batı 
+ Ataşehir\, 34764 Istanbul\, Turkiye 
+END:VEVENT
+BEGIN:VEVENT
+UID:mk-rd92az2488lvt7a6cg6j1dlg@fenerbahce-ics
+DTSTAMP:20261203T182058Z
+DTSTART:20270320T190000Z
+DTEND:20270320T210000Z
+SUMMARY:🏀 Anadolu Efes - Fenerbahçe Tarfin (saat belli değil)
+DESCRIPTION:Turnuva: Basketbol Süper Ligi\nTarih: 20.03.2027 – saat hen
+ üz açıklanmadı\; takvimde geçici olarak 20:00 (Almanya) gösteriliyor
+ \, açıklanınca otomatik düzelir\nhttps://www.mackolik.com/basketbol/ma
+ c/anadolu-efes-vs-fenerbah%C3%A7e-tarfin/rd92az2488lvt7a6cg6j1dlg
+CATEGORIES:Basketbol Süper Ligi
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+LOCATION:İstanbul
+URL:https://www.mackolik.com/basketbol/mac/anadolu-efes-vs-fenerbah%C3%A7e-
+ tarfin/rd92az2488lvt7a6cg6j1dlg
+END:VEVENT
+BEGIN:VEVENT
+UID:el-E2026_322@fenerbahce-ics
+DTSTAMP:20261203T182058Z
+DTSTART:20270323T184500Z
+DTEND:20270323T204500Z
+SUMMARY:🏀 Hapoel Tel Aviv - Fenerbahçe Tarfin
+DESCRIPTION:Turnuva: EuroLeague – 33. hafta\nBaşlama: 23.03.2027 19:45 A
+ lmanya (21:45 TSİ)\nSalon: Arena 8888 Sofia
+CATEGORIES:EuroLeague
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+LOCATION:Arena 8888 Sofia
+END:VEVENT
+BEGIN:VEVENT
+UID:el-E2026_338@fenerbahce-ics
+DTSTAMP:20261203T182058Z
+DTSTART:20270326T174500Z
+DTEND:20270326T194500Z
+SUMMARY:🏀 Fenerbahçe Tarfin - FC Barcelona
+DESCRIPTION:Turnuva: EuroLeague – 34. hafta\nBaşlama: 26.03.2027 18:45 A
+ lmanya (20:45 TSİ)\nSalon: Ülker Spor ve Etkinlik Salonu
+CATEGORIES:EuroLeague
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+LOCATION:Ülker Spor ve Etkinlik Salonu\, Barbaros Mah. Ihlamur Sok. Batı 
+ Ataşehir\, 34764 Istanbul\, Turkiye 
+END:VEVENT
+BEGIN:VEVENT
+UID:mk-xst51edp7a4vhlxsdoj56m1g@fenerbahce-ics
+DTSTAMP:20261203T182058Z
+DTSTART:20270327T190000Z
+DTEND:20270327T210000Z
+SUMMARY:🏀 Fenerbahçe Tarfin - Beşiktaş Fuzul (saat belli değil)
+DESCRIPTION:Turnuva: Basketbol Süper Ligi\nTarih: 27.03.2027 – saat hen
+ üz açıklanmadı\; takvimde geçici olarak 20:00 (Almanya) gösteriliyor
+ \, açıklanınca otomatik düzelir\nSalon: Ülker Spor ve Etkinlik Salonu
+ \nhttps://www.mackolik.com/basketbol/mac/fenerbah%C3%A7e-tarfin-vs-be%C5%9
+ Fikta%C5%9F-fuzul/xst51edp7a4vhlxsdoj56m1g
+CATEGORIES:Basketbol Süper Ligi
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+LOCATION:Ülker Spor ve Etkinlik Salonu\, İstanbul
+URL:https://www.mackolik.com/basketbol/mac/fenerbah%C3%A7e-tarfin-vs-be%C5%
+ 9Fikta%C5%9F-fuzul/xst51edp7a4vhlxsdoj56m1g
+END:VEVENT
+BEGIN:VEVENT
+UID:el-E2026_344@fenerbahce-ics
+DTSTAMP:20261203T182058Z
+DTSTART:20270401T180500Z
+DTEND:20270401T200500Z
+SUMMARY:🏀 Maccabi Tel Aviv - Fenerbahçe Tarfin
+DESCRIPTION:Turnuva: EuroLeague – 35. hafta\nBaşlama: 01.04.2027 20:05 A
+ lmanya (21:05 TSİ)\nSalon: Spyros Kyprianou Athletic Center
+CATEGORIES:EuroLeague
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+LOCATION:Spyros Kyprianou Athletic Center
+END:VEVENT
+BEGIN:VEVENT
+UID:mk-104p5oipwntr9jta8dzlo3x1w@fenerbahce-ics
+DTSTAMP:20261203T182058Z
+DTSTART:20270402T180000Z
+DTEND:20270402T200000Z
+SUMMARY:🏀 Trabzonspor - Fenerbahçe Tarfin (saat belli değil)
+DESCRIPTION:Turnuva: Basketbol Süper Ligi\nTarih: 02.04.2027 – saat hen
+ üz açıklanmadı\; takvimde geçici olarak 20:00 (Almanya) gösteriliyor
+ \, açıklanınca otomatik düzelir\nhttps://www.mackolik.com/basketbol/ma
+ c/trabzonspor-vs-fenerbah%C3%A7e-tarfin/104p5oipwntr9jta8dzlo3x1w
+CATEGORIES:Basketbol Süper Ligi
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+LOCATION:Trabzon
+URL:https://www.mackolik.com/basketbol/mac/trabzonspor-vs-fenerbah%C3%A7e-t
+ arfin/104p5oipwntr9jta8dzlo3x1w
+END:VEVENT
+BEGIN:VEVENT
+UID:el-E2026_356@fenerbahce-ics
+DTSTAMP:20261203T182058Z
+DTSTART:20270406T173000Z
+DTEND:20270406T193000Z
+SUMMARY:🏀 Fenerbahçe Tarfin - Olympiakos
+DESCRIPTION:Turnuva: EuroLeague – 36. hafta\nBaşlama: 06.04.2027 19:30 A
+ lmanya (20:30 TSİ)\nSalon: Ülker Spor ve Etkinlik Salonu
+CATEGORIES:EuroLeague
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+LOCATION:Ülker Spor ve Etkinlik Salonu\, Barbaros Mah. Ihlamur Sok. Batı 
+ Ataşehir\, 34764 Istanbul\, Turkiye 
+END:VEVENT
+BEGIN:VEVENT
+UID:el-E2026_364@fenerbahce-ics
+DTSTAMP:20261203T182058Z
+DTSTART:20270408T180000Z
+DTEND:20270408T200000Z
+SUMMARY:🏀 Bayern Münih - Fenerbahçe Tarfin
+DESCRIPTION:Turnuva: EuroLeague – 37. hafta\nBaşlama: 08.04.2027 20:00 A
+ lmanya (21:00 TSİ)\nSalon: SAP Garden
+CATEGORIES:EuroLeague
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+LOCATION:SAP Garden\, Toni-Merkens-Weg 4\, 80809 Munich - Germany
+END:VEVENT
+BEGIN:VEVENT
+UID:mk-175cvsu344zlbcm35z3g1i784@fenerbahce-ics
+DTSTAMP:20261203T182058Z
+DTSTART:20270409T180000Z
+DTEND:20270409T200000Z
+SUMMARY:🏀 Fenerbahçe Tarfin - Pizza Bulls Bordo BK (saat belli değil)
+DESCRIPTION:Turnuva: Basketbol Süper Ligi\nTarih: 09.04.2027 – saat hen
+ üz açıklanmadı\; takvimde geçici olarak 20:00 (Almanya) gösteriliyor
+ \, açıklanınca otomatik düzelir\nSalon: Ülker Spor ve Etkinlik Salonu
+ \nhttps://www.mackolik.com/basketbol/mac/fenerbah%C3%A7e-tarfin-vs-pizza-b
+ ulls-bordo-bk/175cvsu344zlbcm35z3g1i784
+CATEGORIES:Basketbol Süper Ligi
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+LOCATION:Ülker Spor ve Etkinlik Salonu\, İstanbul
+URL:https://www.mackolik.com/basketbol/mac/fenerbah%C3%A7e-tarfin-vs-pizza-
+ bulls-bordo-bk/175cvsu344zlbcm35z3g1i784
+END:VEVENT
+BEGIN:VEVENT
+UID:el-E2026_371@fenerbahce-ics
+DTSTAMP:20261203T182058Z
+DTSTART:20270415T170000Z
+DTEND:20270415T190000Z
+SUMMARY:🏀 Žalgiris - Fenerbahçe Tarfin
+DESCRIPTION:Turnuva: EuroLeague – 38. hafta\nBaşlama: 15.04.2027 19:00 A
+ lmanya (20:00 TSİ)\nSalon: Zalgirio Arena
+CATEGORIES:EuroLeague
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+LOCATION:Zalgirio Arena\, Karaliaus Mindaugo Av. 50\, 44287 Kaunas
+END:VEVENT
+BEGIN:VEVENT
+UID:mk-18wh83cpy08kzpzy2yuwfep78@fenerbahce-ics
+DTSTAMP:20261203T182058Z
+DTSTART:20270417T180000Z
+DTEND:20270417T200000Z
+SUMMARY:🏀 Türk Telekom - Fenerbahçe Tarfin (saat belli değil)
+DESCRIPTION:Turnuva: Basketbol Süper Ligi\nTarih: 17.04.2027 – saat hen
+ üz açıklanmadı\; takvimde geçici olarak 20:00 (Almanya) gösteriliyor
+ \, açıklanınca otomatik düzelir\nhttps://www.mackolik.com/basketbol/ma
+ c/t%C3%BCrk-telekom-vs-fenerbah%C3%A7e-tarfin/18wh83cpy08kzpzy2yuwfep78
+CATEGORIES:Basketbol Süper Ligi
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+LOCATION:Ankara
+URL:https://www.mackolik.com/basketbol/mac/t%C3%BCrk-telekom-vs-fenerbah%C3
+ %A7e-tarfin/18wh83cpy08kzpzy2yuwfep78
+END:VEVENT
+BEGIN:VEVENT
+UID:mk-1ggxjnbaso0qbcx6u5s8t3dw4@fenerbahce-ics
+DTSTAMP:20261203T182058Z
+DTSTART:20270423T180000Z
+DTEND:20270423T200000Z
+SUMMARY:🏀 Fenerbahçe Tarfin - Yukatel Denizli Basket (saat belli değil
+ )
+DESCRIPTION:Turnuva: Basketbol Süper Ligi\nTarih: 23.04.2027 – saat hen
+ üz açıklanmadı\; takvimde geçici olarak 20:00 (Almanya) gösteriliyor
+ \, açıklanınca otomatik düzelir\nSalon: Ülker Spor ve Etkinlik Salonu
+ \nhttps://www.mackolik.com/basketbol/mac/fenerbah%C3%A7e-tarfin-vs-yukatel
+ -denizli-basket/1ggxjnbaso0qbcx6u5s8t3dw4
+CATEGORIES:Basketbol Süper Ligi
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+LOCATION:Ülker Spor ve Etkinlik Salonu\, İstanbul
+URL:https://www.mackolik.com/basketbol/mac/fenerbah%C3%A7e-tarfin-vs-yukate
+ l-denizli-basket/1ggxjnbaso0qbcx6u5s8t3dw4
+END:VEVENT
+BEGIN:VEVENT
+UID:mk-1hn6lqios4cmqf6l22940igwk@fenerbahce-ics
+DTSTAMP:20261203T182058Z
+DTSTART:20270430T180000Z
+DTEND:20270430T200000Z
+SUMMARY:🏀 Galatasaray MCT T. - Fenerbahçe Tarfin (saat belli değil)
+DESCRIPTION:Turnuva: Basketbol Süper Ligi\nTarih: 30.04.2027 – saat hen
+ üz açıklanmadı\; takvimde geçici olarak 20:00 (Almanya) gösteriliyor
+ \, açıklanınca otomatik düzelir\nhttps://www.mackolik.com/basketbol/ma
+ c/galatasaray-mct-t-vs-fenerbah%C3%A7e-tarfin/1hn6lqios4cmqf6l22940igwk
+CATEGORIES:Basketbol Süper Ligi
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+LOCATION:İstanbul
+URL:https://www.mackolik.com/basketbol/mac/galatasaray-mct-t-vs-fenerbah%C3
+ %A7e-tarfin/1hn6lqios4cmqf6l22940igwk
+END:VEVENT
+BEGIN:VEVENT
+UID:mk-1ptkbs9nxhwoplo7df9nsct1w@fenerbahce-ics
+DTSTAMP:20261203T182058Z
+DTSTART:20270507T180000Z
+DTEND:20270507T200000Z
+SUMMARY:🏀 Fenerbahçe Tarfin - Esenler Erokspor (saat belli değil)
+DESCRIPTION:Turnuva: Basketbol Süper Ligi\nTarih: 07.05.2027 – saat hen
+ üz açıklanmadı\; takvimde geçici olarak 20:00 (Almanya) gösteriliyor
+ \, açıklanınca otomatik düzelir\nSalon: Ülker Spor ve Etkinlik Salonu
+ \nhttps://www.mackolik.com/basketbol/mac/fenerbah%C3%A7e-tarfin-vs-esenler
+ -erokspor/1ptkbs9nxhwoplo7df9nsct1w
+CATEGORIES:Basketbol Süper Ligi
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+LOCATION:Ülker Spor ve Etkinlik Salonu\, İstanbul
+URL:https://www.mackolik.com/basketbol/mac/fenerbah%C3%A7e-tarfin-vs-esenle
+ r-erokspor/1ptkbs9nxhwoplo7df9nsct1w
+END:VEVENT
+END:VCALENDAR

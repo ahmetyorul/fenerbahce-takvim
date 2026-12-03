@@ -1,0 +1,895 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//fenerbahce-ics//Fenerbahce 2026-27//TR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Fenerbahçe Futbol 2026-27
+X-WR-TIMEZONE:Europe/Berlin
+X-WR-CALDESC:Fenerbahçe erkek A takımı – tüm kulvarlar\, skorlar\, sa
+ atler ve statlar
+REFRESH-INTERVAL;VALUE=DURATION:PT1H
+X-PUBLISHED-TTL:PT1H
+BEGIN:VEVENT
+UID:espn-401877768@fenerbahce-ics
+DTSTAMP:20261203T182057Z
+LAST-MODIFIED:20261203T182057Z
+DTSTART:20260721T180000Z
+DTEND:20260721T200000Z
+SUMMARY:✅ Fenerbahçe 1-0 Górnik Zabrze
+DESCRIPTION:Turnuva: UEFA Şampiyonlar Ligi Eleme – 2. Ön Eleme Turu\nBa
+ şlama: 21.07.2026 20:00 Almanya (21:00 TSİ)\nSkor: Fenerbahçe 1-0 Górn
+ ik Zabrze\n1st Leg\nStat: Chobani Stadyumu Fenerbahçe Şükrü Saracoğlu
+  Spor Kompleksi\, İstanbul\nhttps://www.espn.com/soccer/match/_/gameId/40
+ 1877768/gornik-zabrze-fenerbahce
+CATEGORIES:UEFA Şampiyonlar Ligi Eleme
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+LOCATION:Chobani Stadyumu Fenerbahçe Şükrü Saracoğlu Spor Kompleksi\, 
+ İstanbul\, Türkiye
+URL:https://www.espn.com/soccer/match/_/gameId/401877768/gornik-zabrze-fene
+ rbahce
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-401877767@fenerbahce-ics
+DTSTAMP:20261203T182057Z
+LAST-MODIFIED:20261203T182057Z
+DTSTART:20260729T180000Z
+DTEND:20260729T200000Z
+SUMMARY:🟰 Górnik Zabrze 1-1 Fenerbahçe
+DESCRIPTION:Turnuva: UEFA Şampiyonlar Ligi Eleme – 2. Ön Eleme Turu\nBa
+ şlama: 29.07.2026 20:00 Almanya (21:00 TSİ)\nSkor: Górnik Zabrze 1-1 Fe
+ nerbahçe\n2nd Leg - Fenerbahce win 2-1 on aggregate\nhttps://www.espn.com
+ /soccer/match/_/gameId/401877767/fenerbahce-gornik-zabrze
+CATEGORIES:UEFA Şampiyonlar Ligi Eleme
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://www.espn.com/soccer/match/_/gameId/401877767/fenerbahce-gornik-
+ zabrze
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-401902674@fenerbahce-ics
+DTSTAMP:20261203T182057Z
+LAST-MODIFIED:20261203T182057Z
+DTSTART:20260805T180000Z
+DTEND:20260805T200000Z
+SUMMARY:✅ Fenerbahçe 2-0 Sturm Graz
+DESCRIPTION:Turnuva: UEFA Şampiyonlar Ligi Eleme – 3. Ön Eleme Turu\nBa
+ şlama: 05.08.2026 20:00 Almanya (21:00 TSİ)\nSkor: Fenerbahçe 2-0 Sturm
+  Graz\n1st Leg\nStat: Chobani Stadyumu Fenerbahçe Şükrü Saracoğlu Spo
+ r Kompleksi\, İstanbul\nhttps://www.espn.com/soccer/match/_/gameId/401902
+ 674/sk-sturm-graz-fenerbahce
+CATEGORIES:UEFA Şampiyonlar Ligi Eleme
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+LOCATION:Chobani Stadyumu Fenerbahçe Şükrü Saracoğlu Spor Kompleksi\, 
+ İstanbul\, Türkiye
+URL:https://www.espn.com/soccer/match/_/gameId/401902674/sk-sturm-graz-fene
+ rbahce
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-401902700@fenerbahce-ics
+DTSTAMP:20261203T182057Z
+LAST-MODIFIED:20261203T182057Z
+DTSTART:20260811T183000Z
+DTEND:20260811T203000Z
+SUMMARY:✅ Sturm Graz 0-1 Fenerbahçe
+DESCRIPTION:Turnuva: UEFA Şampiyonlar Ligi Eleme – 3. Ön Eleme Turu\nBa
+ şlama: 11.08.2026 20:30 Almanya (21:30 TSİ)\nSkor: Sturm Graz 0-1 Fenerb
+ ahçe\n2nd Leg - Fenerbahce win 3-0 on aggregate\nStat: Merkur Arena\, Gra
+ z\nhttps://www.espn.com/soccer/match/_/gameId/401902700/fenerbahce-sk-stur
+ m-graz
+CATEGORIES:UEFA Şampiyonlar Ligi Eleme
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+LOCATION:Merkur Arena\, Graz\, Austria
+URL:https://www.espn.com/soccer/match/_/gameId/401902700/fenerbahce-sk-stur
+ m-graz
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-401888323@fenerbahce-ics
+DTSTAMP:20261203T182057Z
+LAST-MODIFIED:20261203T182057Z
+DTSTART:20260815T183000Z
+DTEND:20260815T203000Z
+SUMMARY:❌ Gençlerbirliği 2-1 Fenerbahçe
+DESCRIPTION:Turnuva: Trendyol Süper Lig\nBaşlama: 15.08.2026 20:30 Almany
+ a (21:30 TSİ)\nSkor: Gençlerbirliği 2-1 Fenerbahçe\nStat: Eryaman Stad
+ ium\, Ankara\nhttps://www.espn.com/soccer/match/_/gameId/401888323/fenerba
+ hce-genclerbirligi
+CATEGORIES:Trendyol Süper Lig
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+LOCATION:Eryaman Stadium\, Ankara\, Türkiye
+URL:https://www.espn.com/soccer/match/_/gameId/401888323/fenerbahce-gencler
+ birligi
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-401909204@fenerbahce-ics
+DTSTAMP:20261203T182057Z
+LAST-MODIFIED:20261203T182057Z
+DTSTART:20260818T190000Z
+DTEND:20260818T210000Z
+SUMMARY:🟰 Fenerbahçe 1-1 Lyon
+DESCRIPTION:Turnuva: UEFA Şampiyonlar Ligi Eleme – Play-off Turu\nBaşla
+ ma: 18.08.2026 21:00 Almanya (22:00 TSİ)\nSkor: Fenerbahçe 1-1 Lyon\n1st
+  Leg\nStat: Chobani Stadyumu Fenerbahçe Şükrü Saracoğlu Spor Kompleks
+ i\, İstanbul\nhttps://www.espn.com/soccer/match/_/gameId/401909204/lyon-f
+ enerbahce
+CATEGORIES:UEFA Şampiyonlar Ligi Eleme
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+LOCATION:Chobani Stadyumu Fenerbahçe Şükrü Saracoğlu Spor Kompleksi\, 
+ İstanbul\, Türkiye
+URL:https://www.espn.com/soccer/match/_/gameId/401909204/lyon-fenerbahce
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-401888314@fenerbahce-ics
+DTSTAMP:20261203T182057Z
+LAST-MODIFIED:20261203T182057Z
+DTSTART:20260822T183000Z
+DTEND:20260822T203000Z
+SUMMARY:✅ Fenerbahçe 4-2 Konyaspor
+DESCRIPTION:Turnuva: Trendyol Süper Lig\nBaşlama: 22.08.2026 20:30 Almany
+ a (21:30 TSİ)\nSkor: Fenerbahçe 4-2 Konyaspor\nStat: Chobani Stadyumu Fe
+ nerbahçe Şükrü Saracoğlu Spor Kompleksi\, İstanbul\nhttps://www.espn
+ .com/soccer/match/_/gameId/401888314/konyaspor-fenerbahce
+CATEGORIES:Trendyol Süper Lig
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+LOCATION:Chobani Stadyumu Fenerbahçe Şükrü Saracoğlu Spor Kompleksi\, 
+ İstanbul\, Türkiye
+URL:https://www.espn.com/soccer/match/_/gameId/401888314/konyaspor-fenerbah
+ ce
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-401909203@fenerbahce-ics
+DTSTAMP:20261203T182057Z
+LAST-MODIFIED:20261203T182057Z
+DTSTART:20260826T190000Z
+DTEND:20260826T210000Z
+SUMMARY:✅ Lyon 1-2 Fenerbahçe
+DESCRIPTION:Turnuva: UEFA Şampiyonlar Ligi Eleme – Play-off Turu\nBaşla
+ ma: 26.08.2026 21:00 Almanya (22:00 TSİ)\nSkor: Lyon 1-2 Fenerbahçe\n2nd
+  Leg - Fenerbahce win 3-2 on aggregate\nStat: Groupama Stadium\, Lyon\nhtt
+ ps://www.espn.com/soccer/match/_/gameId/401909203/fenerbahce-lyon
+CATEGORIES:UEFA Şampiyonlar Ligi Eleme
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+LOCATION:Groupama Stadium\, Lyon\, France
+URL:https://www.espn.com/soccer/match/_/gameId/401909203/fenerbahce-lyon
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-401888306@fenerbahce-ics
+DTSTAMP:20261203T182057Z
+LAST-MODIFIED:20261203T182057Z
+DTSTART:20260830T183000Z
+DTEND:20260830T203000Z
+SUMMARY:✅ Samsunspor 0-2 Fenerbahçe
+DESCRIPTION:Turnuva: Trendyol Süper Lig\nBaşlama: 30.08.2026 20:30 Almany
+ a (21:30 TSİ)\nSkor: Samsunspor 0-2 Fenerbahçe\nStat: Samsun 19 Mayis St
+ adium\, Samsun\nhttps://www.espn.com/soccer/match/_/gameId/401888306/fener
+ bahce-samsunspor
+CATEGORIES:Trendyol Süper Lig
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+LOCATION:Samsun 19 Mayis Stadium\, Samsun\, Türkiye
+URL:https://www.espn.com/soccer/match/_/gameId/401888306/fenerbahce-samsuns
+ por
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-401888301@fenerbahce-ics
+DTSTAMP:20261203T182057Z
+LAST-MODIFIED:20261203T182057Z
+DTSTART:20260905T170000Z
+DTEND:20260905T190000Z
+SUMMARY:❌ Fenerbahçe 1-2 Beşiktaş
+DESCRIPTION:Turnuva: Trendyol Süper Lig\nBaşlama: 05.09.2026 19:00 Almany
+ a (20:00 TSİ)\nSkor: Fenerbahçe 1-2 Beşiktaş\nStat: Chobani Stadyumu F
+ enerbahçe Şükrü Saracoğlu Spor Kompleksi\, İstanbul\nhttps://www.esp
+ n.com/soccer/match/_/gameId/401888301/besiktas-fenerbahce
+CATEGORIES:Trendyol Süper Lig
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+LOCATION:Chobani Stadyumu Fenerbahçe Şükrü Saracoğlu Spor Kompleksi\, 
+ İstanbul\, Türkiye
+URL:https://www.espn.com/soccer/match/_/gameId/401888301/besiktas-fenerbahc
+ e
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-401915444@fenerbahce-ics
+DTSTAMP:20261203T182057Z
+LAST-MODIFIED:20261203T182057Z
+DTSTART:20260910T164500Z
+DTEND:20260910T184500Z
+SUMMARY:🟰 Fenerbahçe 1-1 Roma
+DESCRIPTION:Turnuva: UEFA Şampiyonlar Ligi\nBaşlama: 10.09.2026 18:45 Alm
+ anya (19:45 TSİ)\nSkor: Fenerbahçe 1-1 Roma\nStat: Chobani Stadyumu Fene
+ rbahçe Şükrü Saracoğlu Spor Kompleksi\, İstanbul\nhttps://www.espn.c
+ om/soccer/match/_/gameId/401915444/as-roma-fenerbahce
+CATEGORIES:UEFA Şampiyonlar Ligi
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+LOCATION:Chobani Stadyumu Fenerbahçe Şükrü Saracoğlu Spor Kompleksi\, 
+ İstanbul\, Türkiye
+URL:https://www.espn.com/soccer/match/_/gameId/401915444/as-roma-fenerbahce
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-401888298@fenerbahce-ics
+DTSTAMP:20261203T182057Z
+LAST-MODIFIED:20261203T182057Z
+DTSTART:20260914T170000Z
+DTEND:20260914T190000Z
+SUMMARY:🟰 Gaziantep FK 0-0 Fenerbahçe
+DESCRIPTION:Turnuva: Trendyol Süper Lig\nBaşlama: 14.09.2026 19:00 Almany
+ a (20:00 TSİ)\nSkor: Gaziantep FK 0-0 Fenerbahçe\nStat: Gaziantep Stadiu
+ m\, Gaziantep\nhttps://www.espn.com/soccer/match/_/gameId/401888298/fenerb
+ ahce-gaziantep-fk
+CATEGORIES:Trendyol Süper Lig
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+LOCATION:Gaziantep Stadium\, Gaziantep\, Türkiye
+URL:https://www.espn.com/soccer/match/_/gameId/401888298/fenerbahce-gaziant
+ ep-fk
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-401888287@fenerbahce-ics
+DTSTAMP:20261203T182057Z
+LAST-MODIFIED:20261203T182057Z
+DTSTART:20260920T140000Z
+DTEND:20260920T160000Z
+SUMMARY:✅ Fenerbahçe 8-0 Eyüpspor
+DESCRIPTION:Turnuva: Trendyol Süper Lig\nBaşlama: 20.09.2026 16:00 Almany
+ a (17:00 TSİ)\nSkor: Fenerbahçe 8-0 Eyüpspor\nStat: Chobani Stadyumu Fe
+ nerbahçe Şükrü Saracoğlu Spor Kompleksi\, İstanbul\nhttps://www.espn
+ .com/soccer/match/_/gameId/401888287/eyupspor-fenerbahce
+CATEGORIES:Trendyol Süper Lig
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+LOCATION:Chobani Stadyumu Fenerbahçe Şükrü Saracoğlu Spor Kompleksi\, 
+ İstanbul\, Türkiye
+URL:https://www.espn.com/soccer/match/_/gameId/401888287/eyupspor-fenerbahc
+ e
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-401888282@fenerbahce-ics
+DTSTAMP:20261203T182057Z
+LAST-MODIFIED:20261203T182057Z
+DTSTART:20261010T160000Z
+DTEND:20261010T180000Z
+SUMMARY:✅ Çaykur Rizespor 0-3 Fenerbahçe
+DESCRIPTION:Turnuva: Trendyol Süper Lig\nBaşlama: 10.10.2026 18:00 Almany
+ a (19:00 TSİ)\nSkor: Çaykur Rizespor 0-3 Fenerbahçe\nStat: Estadio Cayk
+ ur Didi\, Rize\nhttps://www.espn.com/soccer/match/_/gameId/401888282/fener
+ bahce-caykur-rizespor
+CATEGORIES:Trendyol Süper Lig
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+LOCATION:Estadio Caykur Didi\, Rize\, Türkiye
+URL:https://www.espn.com/soccer/match/_/gameId/401888282/fenerbahce-caykur-
+ rizespor
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-401915409@fenerbahce-ics
+DTSTAMP:20261203T182057Z
+LAST-MODIFIED:20261203T182057Z
+DTSTART:20261014T190000Z
+DTEND:20261014T210000Z
+SUMMARY:❌ Aston Villa 6-0 Fenerbahçe
+DESCRIPTION:Turnuva: UEFA Şampiyonlar Ligi\nBaşlama: 14.10.2026 21:00 Alm
+ anya (22:00 TSİ)\nSkor: Aston Villa 6-0 Fenerbahçe\nStat: Villa Park\, B
+ irmingham\nhttps://www.espn.com/soccer/match/_/gameId/401915409/fenerbahce
+ -aston-villa
+CATEGORIES:UEFA Şampiyonlar Ligi
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+LOCATION:Villa Park\, Birmingham\, England
+URL:https://www.espn.com/soccer/match/_/gameId/401915409/fenerbahce-aston-v
+ illa
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-401888273@fenerbahce-ics
+DTSTAMP:20261203T182057Z
+LAST-MODIFIED:20261203T182057Z
+DTSTART:20261017T160000Z
+DTEND:20261017T180000Z
+SUMMARY:✅ Fenerbahçe 3-0 Alanyaspor
+DESCRIPTION:Turnuva: Trendyol Süper Lig\nBaşlama: 17.10.2026 18:00 Almany
+ a (19:00 TSİ)\nSkor: Fenerbahçe 3-0 Alanyaspor\nStat: Chobani Stadyumu F
+ enerbahçe Şükrü Saracoğlu Spor Kompleksi\, İstanbul\nhttps://www.esp
+ n.com/soccer/match/_/gameId/401888273/alanyaspor-fenerbahce
+CATEGORIES:Trendyol Süper Lig
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+LOCATION:Chobani Stadyumu Fenerbahçe Şükrü Saracoğlu Spor Kompleksi\, 
+ İstanbul\, Türkiye
+URL:https://www.espn.com/soccer/match/_/gameId/401888273/alanyaspor-fenerba
+ hce
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-401915403@fenerbahce-ics
+DTSTAMP:20261203T182057Z
+LAST-MODIFIED:20261203T182057Z
+DTSTART:20261020T164500Z
+DTEND:20261020T184500Z
+SUMMARY:🟰 Fenerbahçe 2-2 Slavia Prag
+DESCRIPTION:Turnuva: UEFA Şampiyonlar Ligi\nBaşlama: 20.10.2026 18:45 Alm
+ anya (19:45 TSİ)\nSkor: Fenerbahçe 2-2 Slavia Prag\nStat: Chobani Stadyu
+ mu Fenerbahçe Şükrü Saracoğlu Spor Kompleksi\, İstanbul\nhttps://www
+ .espn.com/soccer/match/_/gameId/401915403/slavia-prague-fenerbahce
+CATEGORIES:UEFA Şampiyonlar Ligi
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+LOCATION:Chobani Stadyumu Fenerbahçe Şükrü Saracoğlu Spor Kompleksi\, 
+ İstanbul\, Türkiye
+URL:https://www.espn.com/soccer/match/_/gameId/401915403/slavia-prague-fene
+ rbahce
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-401888265@fenerbahce-ics
+DTSTAMP:20261203T182057Z
+LAST-MODIFIED:20261203T182057Z
+DTSTART:20261026T183000Z
+DTEND:20261026T203000Z
+SUMMARY:❌ Galatasaray 2-1 Fenerbahçe
+DESCRIPTION:Turnuva: Trendyol Süper Lig\nBaşlama: 26.10.2026 19:30 Almany
+ a (21:30 TSİ)\nSkor: Galatasaray 2-1 Fenerbahçe\nStat: RAMS Park\, İsta
+ nbul\nhttps://www.espn.com/soccer/match/_/gameId/401888265/fenerbahce-gala
+ tasaray
+CATEGORIES:Trendyol Süper Lig
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+LOCATION:RAMS Park\, İstanbul\, Türkiye
+URL:https://www.espn.com/soccer/match/_/gameId/401888265/fenerbahce-galatas
+ aray
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-401888258@fenerbahce-ics
+DTSTAMP:20261203T182057Z
+LAST-MODIFIED:20261203T182057Z
+DTSTART:20261031T160000Z
+DTEND:20261031T180000Z
+SUMMARY:❌ Fenerbahçe 1-2 Göztepe
+DESCRIPTION:Turnuva: Trendyol Süper Lig\nBaşlama: 31.10.2026 17:00 Almany
+ a (19:00 TSİ)\nSkor: Fenerbahçe 1-2 Göztepe\nStat: Chobani Stadyumu Fen
+ erbahçe Şükrü Saracoğlu Spor Kompleksi\, İstanbul\nhttps://www.espn.
+ com/soccer/match/_/gameId/401888258/goztepe-fenerbahce
+CATEGORIES:Trendyol Süper Lig
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+LOCATION:Chobani Stadyumu Fenerbahçe Şükrü Saracoğlu Spor Kompleksi\, 
+ İstanbul\, Türkiye
+URL:https://www.espn.com/soccer/match/_/gameId/401888258/goztepe-fenerbahce
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-401915382@fenerbahce-ics
+DTSTAMP:20261203T182057Z
+LAST-MODIFIED:20261203T182057Z
+DTSTART:20261104T174500Z
+DTEND:20261104T194500Z
+SUMMARY:✅ Fenerbahçe 3-2 Liverpool
+DESCRIPTION:Turnuva: UEFA Şampiyonlar Ligi\nBaşlama: 04.11.2026 18:45 Alm
+ anya (20:45 TSİ)\nSkor: Fenerbahçe 3-2 Liverpool\nStat: Chobani Stadyumu
+  Fenerbahçe Şükrü Saracoğlu Spor Kompleksi\, İstanbul\nhttps://www.e
+ spn.com/soccer/match/_/gameId/401915382/liverpool-fenerbahce
+CATEGORIES:UEFA Şampiyonlar Ligi
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+LOCATION:Chobani Stadyumu Fenerbahçe Şükrü Saracoğlu Spor Kompleksi\, 
+ İstanbul\, Türkiye
+URL:https://www.espn.com/soccer/match/_/gameId/401915382/liverpool-fenerbah
+ ce
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-401888372@fenerbahce-ics
+DTSTAMP:20261203T182057Z
+LAST-MODIFIED:20261203T182057Z
+DTSTART:20261108T130000Z
+DTEND:20261108T150000Z
+SUMMARY:✅ Çorum FK 0-5 Fenerbahçe
+DESCRIPTION:Turnuva: Trendyol Süper Lig\nBaşlama: 08.11.2026 14:00 Almany
+ a (16:00 TSİ)\nSkor: Çorum FK 0-5 Fenerbahçe\nStat: Çorum Sehir Stadyu
+ mu\, Çorum\nhttps://www.espn.com/soccer/match/_/gameId/401888372/fenerbah
+ ce-corum-fk
+CATEGORIES:Trendyol Süper Lig
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+LOCATION:Çorum Sehir Stadyumu\, Çorum\, Türkiye
+URL:https://www.espn.com/soccer/match/_/gameId/401888372/fenerbahce-corum-f
+ k
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-401888244@fenerbahce-ics
+DTSTAMP:20261203T182057Z
+LAST-MODIFIED:20261203T182057Z
+DTSTART:20261121T160000Z
+DTEND:20261121T180000Z
+SUMMARY:🟰 Kocaelispor 2-2 Fenerbahçe
+DESCRIPTION:Turnuva: Trendyol Süper Lig\nBaşlama: 21.11.2026 17:00 Almany
+ a (19:00 TSİ)\nSkor: Kocaelispor 2-2 Fenerbahçe\nStat: Yildiz Entegre Ko
+ caeli Stadyumu\, Kocaeli\nhttps://www.espn.com/soccer/match/_/gameId/40188
+ 8244/fenerbahce-kocaelispor
+CATEGORIES:Trendyol Süper Lig
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+LOCATION:Yildiz Entegre Kocaeli Stadyumu\, Kocaeli\, Türkiye
+URL:https://www.espn.com/soccer/match/_/gameId/401888244/fenerbahce-kocaeli
+ spor
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-401915375@fenerbahce-ics
+DTSTAMP:20261203T182057Z
+LAST-MODIFIED:20261203T182057Z
+DTSTART:20261125T200000Z
+DTEND:20261125T220000Z
+SUMMARY:✅ Shakhtar Donetsk 0-1 Fenerbahçe
+DESCRIPTION:Turnuva: UEFA Şampiyonlar Ligi\nBaşlama: 25.11.2026 21:00 Alm
+ anya (23:00 TSİ)\nSkor: Shakhtar Donetsk 0-1 Fenerbahçe\nStat: Stamford 
+ Bridge\, London\nhttps://www.espn.com/soccer/match/_/gameId/401915375/fene
+ rbahce-shakhtar-donetsk
+CATEGORIES:UEFA Şampiyonlar Ligi
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+LOCATION:Stamford Bridge\, London\, England
+URL:https://www.espn.com/soccer/match/_/gameId/401915375/fenerbahce-shakhta
+ r-donetsk
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-401888238@fenerbahce-ics
+DTSTAMP:20261203T182057Z
+LAST-MODIFIED:20261203T182057Z
+DTSTART:20261129T160000Z
+DTEND:20261129T180000Z
+SUMMARY:✅ Fenerbahçe 3-0 Erzurumspor FK
+DESCRIPTION:Turnuva: Trendyol Süper Lig\nBaşlama: 29.11.2026 17:00 Almany
+ a (19:00 TSİ)\nSkor: Fenerbahçe 3-0 Erzurumspor FK\nStat: Chobani Stadyu
+ mu Fenerbahçe Şükrü Saracoğlu Spor Kompleksi\, İstanbul\nhttps://www
+ .espn.com/soccer/match/_/gameId/401888238/erzurum-bb-fenerbahce
+CATEGORIES:Trendyol Süper Lig
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+LOCATION:Chobani Stadyumu Fenerbahçe Şükrü Saracoğlu Spor Kompleksi\, 
+ İstanbul\, Türkiye
+URL:https://www.espn.com/soccer/match/_/gameId/401888238/erzurum-bb-fenerba
+ hce
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-401888234@fenerbahce-ics
+DTSTAMP:20261203T182057Z
+LAST-MODIFIED:20261203T182057Z
+DTSTART:20261205T160000Z
+DTEND:20261205T180000Z
+SUMMARY:⚽ Başakşehir - Fenerbahçe
+DESCRIPTION:Turnuva: Trendyol Süper Lig\nBaşlama: 05.12.2026 17:00 Almany
+ a (19:00 TSİ)\nStat: Başakşehir Fatih Terim Stadyumu\, İstanbul\nhttps
+ ://www.espn.com/soccer/match/_/gameId/401888234/fenerbahce-istanbul-basaks
+ ehir
+CATEGORIES:Trendyol Süper Lig
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+LOCATION:Başakşehir Fatih Terim Stadyumu\, İstanbul\, Türkiye
+URL:https://www.espn.com/soccer/match/_/gameId/401888234/fenerbahce-istanbu
+ l-basaksehir
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-401915281@fenerbahce-ics
+DTSTAMP:20261203T182057Z
+LAST-MODIFIED:20261203T182057Z
+DTSTART:20261209T200000Z
+DTEND:20261209T220000Z
+SUMMARY:⚽ LASK Linz - Fenerbahçe
+DESCRIPTION:Turnuva: UEFA Şampiyonlar Ligi\nBaşlama: 09.12.2026 21:00 Alm
+ anya (23:00 TSİ)\nStat: Raiffeisen Arena (Oberösterreich Arena)\, Linz\n
+ https://www.espn.com/soccer/match/_/gameId/401915281/fenerbahce-lask-linz
+CATEGORIES:UEFA Şampiyonlar Ligi
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+LOCATION:Raiffeisen Arena (Oberösterreich Arena)\, Linz\, Austria
+URL:https://www.espn.com/soccer/match/_/gameId/401915281/fenerbahce-lask-li
+ nz
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-401888223@fenerbahce-ics
+DTSTAMP:20261203T182057Z
+LAST-MODIFIED:20261203T182057Z
+DTSTART:20261213T160000Z
+DTEND:20261213T180000Z
+SUMMARY:⚽ Fenerbahçe - Trabzonspor
+DESCRIPTION:Turnuva: Trendyol Süper Lig\nBaşlama: 13.12.2026 17:00 Almany
+ a (19:00 TSİ)\nStat: Chobani Stadyumu Fenerbahçe Şükrü Saracoğlu Spo
+ r Kompleksi\, İstanbul\nhttps://www.espn.com/soccer/match/_/gameId/401888
+ 223/trabzonspor-fenerbahce
+CATEGORIES:Trendyol Süper Lig
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+LOCATION:Chobani Stadyumu Fenerbahçe Şükrü Saracoğlu Spor Kompleksi\, 
+ İstanbul\, Türkiye
+URL:https://www.espn.com/soccer/match/_/gameId/401888223/trabzonspor-fenerb
+ ahce
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-401888219@fenerbahce-ics
+DTSTAMP:20261203T182057Z
+LAST-MODIFIED:20261203T182057Z
+DTSTART:20261218T170000Z
+DTEND:20261218T190000Z
+SUMMARY:⚽ Kasımpaşa - Fenerbahçe
+DESCRIPTION:Turnuva: Trendyol Süper Lig\nBaşlama: 18.12.2026 18:00 Almany
+ a (20:00 TSİ)\nStat: Recep Tayyip Erdoğan Stadyumu\, İstanbul\nhttps://
+ www.espn.com/soccer/match/_/gameId/401888219/fenerbahce-kasimpasa
+CATEGORIES:Trendyol Süper Lig
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+LOCATION:Recep Tayyip Erdoğan Stadyumu\, İstanbul\, Türkiye
+URL:https://www.espn.com/soccer/match/_/gameId/401888219/fenerbahce-kasimpa
+ sa
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-401888360@fenerbahce-ics
+DTSTAMP:20261203T182057Z
+LAST-MODIFIED:20261203T182057Z
+DTSTART:20270117T200000Z
+DTEND:20270117T220000Z
+SUMMARY:⚽ Fenerbahçe - Amedspor
+DESCRIPTION:Turnuva: Trendyol Süper Lig\nBaşlama: 17.01.2027 21:00 Almany
+ a (23:00 TSİ) – saat/tarih henüz kesinleşmedi\nStat: Chobani Stadyumu
+  Fenerbahçe Şükrü Saracoğlu Spor Kompleksi\, İstanbul\nhttps://www.e
+ spn.com/soccer/match/_/gameId/401888360/amed-sfk-fenerbahce
+CATEGORIES:Trendyol Süper Lig
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+LOCATION:Chobani Stadyumu Fenerbahçe Şükrü Saracoğlu Spor Kompleksi\, 
+ İstanbul\, Türkiye
+URL:https://www.espn.com/soccer/match/_/gameId/401888360/amed-sfk-fenerbahc
+ e
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-401915277@fenerbahce-ics
+DTSTAMP:20261203T182057Z
+LAST-MODIFIED:20261203T182057Z
+DTSTART:20270120T174500Z
+DTEND:20270120T194500Z
+SUMMARY:⚽ Fenerbahçe - Villarreal
+DESCRIPTION:Turnuva: UEFA Şampiyonlar Ligi\nBaşlama: 20.01.2027 18:45 Alm
+ anya (20:45 TSİ)\nStat: Chobani Stadyumu Fenerbahçe Şükrü Saracoğlu 
+ Spor Kompleksi\, İstanbul\nhttps://www.espn.com/soccer/match/_/gameId/401
+ 915277/villarreal-fenerbahce
+CATEGORIES:UEFA Şampiyonlar Ligi
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+LOCATION:Chobani Stadyumu Fenerbahçe Şükrü Saracoğlu Spor Kompleksi\, 
+ İstanbul\, Türkiye
+URL:https://www.espn.com/soccer/match/_/gameId/401915277/villarreal-fenerba
+ hce
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-401888204@fenerbahce-ics
+DTSTAMP:20261203T182057Z
+LAST-MODIFIED:20261203T182057Z
+DTSTART:20270124T200000Z
+DTEND:20270124T220000Z
+SUMMARY:⚽ Fenerbahçe - Gençlerbirliği
+DESCRIPTION:Turnuva: Trendyol Süper Lig\nBaşlama: 24.01.2027 21:00 Almany
+ a (23:00 TSİ) – saat/tarih henüz kesinleşmedi\nStat: Chobani Stadyumu
+  Fenerbahçe Şükrü Saracoğlu Spor Kompleksi\, İstanbul\nhttps://www.e
+ spn.com/soccer/match/_/gameId/401888204/genclerbirligi-fenerbahce
+CATEGORIES:Trendyol Süper Lig
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+LOCATION:Chobani Stadyumu Fenerbahçe Şükrü Saracoğlu Spor Kompleksi\, 
+ İstanbul\, Türkiye
+URL:https://www.espn.com/soccer/match/_/gameId/401888204/genclerbirligi-fen
+ erbahce
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-401915347@fenerbahce-ics
+DTSTAMP:20261203T182057Z
+LAST-MODIFIED:20261203T182057Z
+DTSTART:20270127T200000Z
+DTEND:20270127T220000Z
+SUMMARY:⚽ Atletico Madrid - Fenerbahçe
+DESCRIPTION:Turnuva: UEFA Şampiyonlar Ligi\nBaşlama: 27.01.2027 21:00 Alm
+ anya (23:00 TSİ)\nStat: Estadio Metropolitano\, Madrid\nhttps://www.espn.
+ com/soccer/match/_/gameId/401915347/fenerbahce-atletico-madrid
+CATEGORIES:UEFA Şampiyonlar Ligi
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+LOCATION:Estadio Metropolitano\, Madrid\, Spain
+URL:https://www.espn.com/soccer/match/_/gameId/401915347/fenerbahce-atletic
+ o-madrid
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-401888195@fenerbahce-ics
+DTSTAMP:20261203T182057Z
+LAST-MODIFIED:20261203T182057Z
+DTSTART:20270131T200000Z
+DTEND:20270131T220000Z
+SUMMARY:⚽ Konyaspor - Fenerbahçe
+DESCRIPTION:Turnuva: Trendyol Süper Lig\nBaşlama: 31.01.2027 21:00 Almany
+ a (23:00 TSİ) – saat/tarih henüz kesinleşmedi\nStat: Medas Konya Büy
+ üksehir Stadyumu\, Konya\nhttps://www.espn.com/soccer/match/_/gameId/4018
+ 88195/fenerbahce-konyaspor
+CATEGORIES:Trendyol Süper Lig
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+LOCATION:Medas Konya Büyüksehir Stadyumu\, Konya\, Türkiye
+URL:https://www.espn.com/soccer/match/_/gameId/401888195/fenerbahce-konyasp
+ or
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-401888188@fenerbahce-ics
+DTSTAMP:20261203T182057Z
+LAST-MODIFIED:20261203T182057Z
+DTSTART:20270207T200000Z
+DTEND:20270207T220000Z
+SUMMARY:⚽ Fenerbahçe - Samsunspor
+DESCRIPTION:Turnuva: Trendyol Süper Lig\nBaşlama: 07.02.2027 21:00 Almany
+ a (23:00 TSİ) – saat/tarih henüz kesinleşmedi\nStat: Chobani Stadyumu
+  Fenerbahçe Şükrü Saracoğlu Spor Kompleksi\, İstanbul\nhttps://www.e
+ spn.com/soccer/match/_/gameId/401888188/samsunspor-fenerbahce
+CATEGORIES:Trendyol Süper Lig
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+LOCATION:Chobani Stadyumu Fenerbahçe Şükrü Saracoğlu Spor Kompleksi\, 
+ İstanbul\, Türkiye
+URL:https://www.espn.com/soccer/match/_/gameId/401888188/samsunspor-fenerba
+ hce
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-401888183@fenerbahce-ics
+DTSTAMP:20261203T182057Z
+LAST-MODIFIED:20261203T182057Z
+DTSTART:20270214T200000Z
+DTEND:20270214T220000Z
+SUMMARY:⚽ Beşiktaş - Fenerbahçe
+DESCRIPTION:Turnuva: Trendyol Süper Lig\nBaşlama: 14.02.2027 21:00 Almany
+ a (23:00 TSİ) – saat/tarih henüz kesinleşmedi\nStat: Vodafone Park\, 
+ İstanbul\nhttps://www.espn.com/soccer/match/_/gameId/401888183/fenerbahce
+ -besiktas
+CATEGORIES:Trendyol Süper Lig
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+LOCATION:Vodafone Park\, İstanbul\, Türkiye
+URL:https://www.espn.com/soccer/match/_/gameId/401888183/fenerbahce-besikta
+ s
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-401888182@fenerbahce-ics
+DTSTAMP:20261203T182057Z
+LAST-MODIFIED:20261203T182057Z
+DTSTART:20270221T200000Z
+DTEND:20270221T220000Z
+SUMMARY:⚽ Fenerbahçe - Gaziantep FK
+DESCRIPTION:Turnuva: Trendyol Süper Lig\nBaşlama: 21.02.2027 21:00 Almany
+ a (23:00 TSİ) – saat/tarih henüz kesinleşmedi\nStat: Chobani Stadyumu
+  Fenerbahçe Şükrü Saracoğlu Spor Kompleksi\, İstanbul\nhttps://www.e
+ spn.com/soccer/match/_/gameId/401888182/gaziantep-fk-fenerbahce
+CATEGORIES:Trendyol Süper Lig
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+LOCATION:Chobani Stadyumu Fenerbahçe Şükrü Saracoğlu Spor Kompleksi\, 
+ İstanbul\, Türkiye
+URL:https://www.espn.com/soccer/match/_/gameId/401888182/gaziantep-fk-fener
+ bahce
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-401888175@fenerbahce-ics
+DTSTAMP:20261203T182057Z
+LAST-MODIFIED:20261203T182057Z
+DTSTART:20270228T200000Z
+DTEND:20270228T220000Z
+SUMMARY:⚽ Eyüpspor - Fenerbahçe
+DESCRIPTION:Turnuva: Trendyol Süper Lig\nBaşlama: 28.02.2027 21:00 Almany
+ a (23:00 TSİ) – saat/tarih henüz kesinleşmedi\nStat: Esenyurt Necmi K
+ adioglu Stadi\, İstanbul\nhttps://www.espn.com/soccer/match/_/gameId/4018
+ 88175/fenerbahce-eyupspor
+CATEGORIES:Trendyol Süper Lig
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+LOCATION:Esenyurt Necmi Kadioglu Stadi\, İstanbul\, Türkiye
+URL:https://www.espn.com/soccer/match/_/gameId/401888175/fenerbahce-eyupspo
+ r
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-401888171@fenerbahce-ics
+DTSTAMP:20261203T182057Z
+LAST-MODIFIED:20261203T182057Z
+DTSTART:20270307T200000Z
+DTEND:20270307T220000Z
+SUMMARY:⚽ Fenerbahçe - Çaykur Rizespor
+DESCRIPTION:Turnuva: Trendyol Süper Lig\nBaşlama: 07.03.2027 21:00 Almany
+ a (23:00 TSİ) – saat/tarih henüz kesinleşmedi\nStat: Chobani Stadyumu
+  Fenerbahçe Şükrü Saracoğlu Spor Kompleksi\, İstanbul\nhttps://www.e
+ spn.com/soccer/match/_/gameId/401888171/caykur-rizespor-fenerbahce
+CATEGORIES:Trendyol Süper Lig
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+LOCATION:Chobani Stadyumu Fenerbahçe Şükrü Saracoğlu Spor Kompleksi\, 
+ İstanbul\, Türkiye
+URL:https://www.espn.com/soccer/match/_/gameId/401888171/caykur-rizespor-fe
+ nerbahce
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-401888167@fenerbahce-ics
+DTSTAMP:20261203T182057Z
+LAST-MODIFIED:20261203T182057Z
+DTSTART:20270314T180000Z
+DTEND:20270314T200000Z
+SUMMARY:⚽ Alanyaspor - Fenerbahçe
+DESCRIPTION:Turnuva: Trendyol Süper Lig\nBaşlama: 14.03.2027 19:00 Almany
+ a (21:00 TSİ) – saat/tarih henüz kesinleşmedi\nStat: Kirbiyik Holding
+  Stadyumu\, Antalya\nhttps://www.espn.com/soccer/match/_/gameId/401888167/
+ fenerbahce-alanyaspor
+CATEGORIES:Trendyol Süper Lig
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+LOCATION:Kirbiyik Holding Stadyumu\, Antalya\, Türkiye
+URL:https://www.espn.com/soccer/match/_/gameId/401888167/fenerbahce-alanyas
+ por
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-401888162@fenerbahce-ics
+DTSTAMP:20261203T182057Z
+LAST-MODIFIED:20261203T182057Z
+DTSTART:20270321T180000Z
+DTEND:20270321T200000Z
+SUMMARY:⚽ Fenerbahçe - Galatasaray
+DESCRIPTION:Turnuva: Trendyol Süper Lig\nBaşlama: 21.03.2027 19:00 Almany
+ a (21:00 TSİ) – saat/tarih henüz kesinleşmedi\nStat: Chobani Stadyumu
+  Fenerbahçe Şükrü Saracoğlu Spor Kompleksi\, İstanbul\nhttps://www.e
+ spn.com/soccer/match/_/gameId/401888162/galatasaray-fenerbahce
+CATEGORIES:Trendyol Süper Lig
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+LOCATION:Chobani Stadyumu Fenerbahçe Şükrü Saracoğlu Spor Kompleksi\, 
+ İstanbul\, Türkiye
+URL:https://www.espn.com/soccer/match/_/gameId/401888162/galatasaray-fenerb
+ ahce
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-401888157@fenerbahce-ics
+DTSTAMP:20261203T182057Z
+LAST-MODIFIED:20261203T182057Z
+DTSTART:20270404T180000Z
+DTEND:20270404T200000Z
+SUMMARY:⚽ Göztepe - Fenerbahçe
+DESCRIPTION:Turnuva: Trendyol Süper Lig\nBaşlama: 04.04.2027 20:00 Almany
+ a (21:00 TSİ) – saat/tarih henüz kesinleşmedi\nStat: Göztepe Gürsel
+  Aksel Stadi\, İzmir\nhttps://www.espn.com/soccer/match/_/gameId/40188815
+ 7/fenerbahce-goztepe
+CATEGORIES:Trendyol Süper Lig
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+LOCATION:Göztepe Gürsel Aksel Stadi\, İzmir\, Türkiye
+URL:https://www.espn.com/soccer/match/_/gameId/401888157/fenerbahce-goztepe
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-401888339@fenerbahce-ics
+DTSTAMP:20261203T182057Z
+LAST-MODIFIED:20261203T182057Z
+DTSTART:20270411T180000Z
+DTEND:20270411T200000Z
+SUMMARY:⚽ Fenerbahçe - Çorum FK
+DESCRIPTION:Turnuva: Trendyol Süper Lig\nBaşlama: 11.04.2027 20:00 Almany
+ a (21:00 TSİ) – saat/tarih henüz kesinleşmedi\nStat: Chobani Stadyumu
+  Fenerbahçe Şükrü Saracoğlu Spor Kompleksi\, İstanbul\nhttps://www.e
+ spn.com/soccer/match/_/gameId/401888339/corum-fk-fenerbahce
+CATEGORIES:Trendyol Süper Lig
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+LOCATION:Chobani Stadyumu Fenerbahçe Şükrü Saracoğlu Spor Kompleksi\, 
+ İstanbul\, Türkiye
+URL:https://www.espn.com/soccer/match/_/gameId/401888339/corum-fk-fenerbahc
+ e
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-401888152@fenerbahce-ics
+DTSTAMP:20261203T182057Z
+LAST-MODIFIED:20261203T182057Z
+DTSTART:20270418T180000Z
+DTEND:20270418T200000Z
+SUMMARY:⚽ Fenerbahçe - Kocaelispor
+DESCRIPTION:Turnuva: Trendyol Süper Lig\nBaşlama: 18.04.2027 20:00 Almany
+ a (21:00 TSİ) – saat/tarih henüz kesinleşmedi\nStat: Chobani Stadyumu
+  Fenerbahçe Şükrü Saracoğlu Spor Kompleksi\, İstanbul\nhttps://www.e
+ spn.com/soccer/match/_/gameId/401888152/kocaelispor-fenerbahce
+CATEGORIES:Trendyol Süper Lig
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+LOCATION:Chobani Stadyumu Fenerbahçe Şükrü Saracoğlu Spor Kompleksi\, 
+ İstanbul\, Türkiye
+URL:https://www.espn.com/soccer/match/_/gameId/401888152/kocaelispor-fenerb
+ ahce
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-401888151@fenerbahce-ics
+DTSTAMP:20261203T182057Z
+LAST-MODIFIED:20261203T182057Z
+DTSTART:20270425T180000Z
+DTEND:20270425T200000Z
+SUMMARY:⚽ Erzurumspor FK - Fenerbahçe
+DESCRIPTION:Turnuva: Trendyol Süper Lig\nBaşlama: 25.04.2027 20:00 Almany
+ a (21:00 TSİ) – saat/tarih henüz kesinleşmedi\nStat: Erzurum Kazim Ka
+ rabekir\, Erzurum\nhttps://www.espn.com/soccer/match/_/gameId/401888151/fe
+ nerbahce-erzurum-bb
+CATEGORIES:Trendyol Süper Lig
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+LOCATION:Erzurum Kazim Karabekir\, Erzurum\, Türkiye
+URL:https://www.espn.com/soccer/match/_/gameId/401888151/fenerbahce-erzurum
+ -bb
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-401888150@fenerbahce-ics
+DTSTAMP:20261203T182057Z
+LAST-MODIFIED:20261203T182057Z
+DTSTART:20270502T180000Z
+DTEND:20270502T200000Z
+SUMMARY:⚽ Fenerbahçe - Başakşehir
+DESCRIPTION:Turnuva: Trendyol Süper Lig\nBaşlama: 02.05.2027 20:00 Almany
+ a (21:00 TSİ) – saat/tarih henüz kesinleşmedi\nStat: Chobani Stadyumu
+  Fenerbahçe Şükrü Saracoğlu Spor Kompleksi\, İstanbul\nhttps://www.e
+ spn.com/soccer/match/_/gameId/401888150/istanbul-basaksehir-fenerbahce
+CATEGORIES:Trendyol Süper Lig
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+LOCATION:Chobani Stadyumu Fenerbahçe Şükrü Saracoğlu Spor Kompleksi\, 
+ İstanbul\, Türkiye
+URL:https://www.espn.com/soccer/match/_/gameId/401888150/istanbul-basaksehi
+ r-fenerbahce
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-401888097@fenerbahce-ics
+DTSTAMP:20261203T182057Z
+LAST-MODIFIED:20261203T182057Z
+DTSTART:20270509T180000Z
+DTEND:20270509T200000Z
+SUMMARY:⚽ Trabzonspor - Fenerbahçe
+DESCRIPTION:Turnuva: Trendyol Süper Lig\nBaşlama: 09.05.2027 20:00 Almany
+ a (21:00 TSİ) – saat/tarih henüz kesinleşmedi\nStat: Papara Park\, Tr
+ abzon\nhttps://www.espn.com/soccer/match/_/gameId/401888097/fenerbahce-tra
+ bzonspor
+CATEGORIES:Trendyol Süper Lig
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+LOCATION:Papara Park\, Trabzon\, Türkiye
+URL:https://www.espn.com/soccer/match/_/gameId/401888097/fenerbahce-trabzon
+ spor
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-401888147@fenerbahce-ics
+DTSTAMP:20261203T182057Z
+LAST-MODIFIED:20261203T182057Z
+DTSTART:20270516T180000Z
+DTEND:20270516T200000Z
+SUMMARY:⚽ Fenerbahçe - Kasımpaşa
+DESCRIPTION:Turnuva: Trendyol Süper Lig\nBaşlama: 16.05.2027 20:00 Almany
+ a (21:00 TSİ) – saat/tarih henüz kesinleşmedi\nStat: Chobani Stadyumu
+  Fenerbahçe Şükrü Saracoğlu Spor Kompleksi\, İstanbul\nhttps://www.e
+ spn.com/soccer/match/_/gameId/401888147/kasimpasa-fenerbahce
+CATEGORIES:Trendyol Süper Lig
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+LOCATION:Chobani Stadyumu Fenerbahçe Şükrü Saracoğlu Spor Kompleksi\, 
+ İstanbul\, Türkiye
+URL:https://www.espn.com/soccer/match/_/gameId/401888147/kasimpasa-fenerbah
+ ce
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-401888327@fenerbahce-ics
+DTSTAMP:20261203T182057Z
+LAST-MODIFIED:20261203T182057Z
+DTSTART:20270523T180000Z
+DTEND:20270523T200000Z
+SUMMARY:⚽ Amedspor - Fenerbahçe
+DESCRIPTION:Turnuva: Trendyol Süper Lig\nBaşlama: 23.05.2027 20:00 Almany
+ a (21:00 TSİ) – saat/tarih henüz kesinleşmedi\nStat: Diyarbakir Stady
+ umu\, Diyarbakır\nhttps://www.espn.com/soccer/match/_/gameId/401888327/fe
+ nerbahce-amed-sfk
+CATEGORIES:Trendyol Süper Lig
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+LOCATION:Diyarbakir Stadyumu\, Diyarbakır\, Türkiye
+URL:https://www.espn.com/soccer/match/_/gameId/401888327/fenerbahce-amed-sf
+ k
+END:VEVENT
+END:VCALENDAR
