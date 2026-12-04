@@ -23,6 +23,8 @@ from futbol_ics import esc, fold, ics_time  # aynı klasördeki futbol scripti
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 MANUAL_FILE = os.path.join(HERE, "basketbol_maclar.json")
+PAGE_FILE = os.path.join(HERE, "mackolik.html")  # iPhone kestirmesinin GitHub'a gönderdiği sayfa
+CACHE_FILE = os.path.join(HERE, "basketbol_onbellek.json")  # Mackolik'in son başarılı okuması
 EL_URL = ("https://feeds.incrowdsports.com/provider/euroleague-feeds/v2/"
           "competitions/E/seasons/E2026/games?teamCode=ULK")
 MACKOLIK_URL = ("https://www.mackolik.com/basketbol/takim/fenerbah%C3%A7e-tarfin/"
@@ -99,8 +101,7 @@ def _txt(fragment):
     return html.unescape(re.sub(r"<[^>]+>", "", fragment)).strip()
 
 
-def mackolik(include_euroleague=False):
-    page = fetch(MACKOLIK_URL)
+def mackolik(page, include_euroleague=False):
     out, league = [], None
     for row in re.split(r'<tr class="p0c-team-matches__row', page)[1:]:
         m = re.search(r'p0c-team-matches__league-link"[^>]*>(.*?)</a>', row, re.S)
@@ -140,6 +141,19 @@ def mackolik(include_euroleague=False):
             "url": link.group(1) if link else "",
         })
     return out
+
+
+def save_cache(matches):
+    rows = [{**m, "start": m["start"].isoformat()} for m in matches]
+    with open(CACHE_FILE, "w", encoding="utf-8") as f:
+        json.dump(rows, f, ensure_ascii=False, indent=1)
+
+
+def load_cache():
+    if not os.path.exists(CACHE_FILE):
+        return []
+    rows = json.load(open(CACHE_FILE, encoding="utf-8"))
+    return [{**r, "start": datetime.fromisoformat(r["start"])} for r in rows]
 
 
 def manual():
@@ -204,21 +218,40 @@ def build_event(m, stamp):
 
 
 def main(out_path):
-    matches, errors = [], []
+    matches = []
     try:
         matches += euroleague()
         el_ok = True
     except Exception as e:
-        errors.append(f"EuroLeague: {e}")
+        print("Uyarı: EuroLeague okunamadı:", e)
         el_ok = False
+    # BSL ve kupalar için Mackolik: 1) doğrudan oku  2) iPhone'un gönderdiği
+    # mackolik.html  3) son başarılı okumanın önbelleği.
+    # (Mackolik GitHub sunucularından gelen istekleri engelliyor.)
+    mk = []
     try:
-        matches += mackolik(include_euroleague=not el_ok)  # EL akışı çökerse yedek
+        mk = mackolik(fetch(MACKOLIK_URL), include_euroleague=not el_ok)
+        print(f"Mackolik doğrudan okundu ({len(mk)} maç).")
     except Exception as e:
-        errors.append(f"Mackolik: {e}")
-    for e in errors:
-        print("Uyarı:", e)
-    if errors and os.path.exists(out_path):
-        sys.exit("Bir kaynak okunamadı; maç kaybolmasın diye mevcut dosya korunuyor.")
+        print(f"Uyarı: Mackolik doğrudan okunamadı ({e}).")
+    if not mk and os.path.exists(PAGE_FILE):
+        try:
+            with open(PAGE_FILE, encoding="utf-8", errors="replace") as f:
+                mk = mackolik(f.read(), include_euroleague=not el_ok)
+            print(f"iPhone'un gönderdiği mackolik.html okundu ({len(mk)} maç).")
+        except Exception as e:
+            print(f"Uyarı: mackolik.html okunamadı ({e}).")
+    if mk:
+        if el_ok:
+            save_cache(mk)
+        matches += mk
+    else:
+        cached = load_cache()
+        print(f"Uyarı: önbellekteki {len(cached)} maç kullanılıyor.")
+        matches += cached
+    if not el_ok and not matches:
+        print("Hiçbir kaynak okunamadı; mevcut dosya korunuyor.")
+        return
     matches += manual()
     matches = [m for m in matches if SEASON_START <= m["start"] <= SEASON_END]
     matches.sort(key=lambda m: m["start"])
