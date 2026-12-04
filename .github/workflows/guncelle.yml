@@ -4,8 +4,7 @@ on:
   schedule:
     - cron: "*/30 * * * *"
   push:
-    paths:
-      - mackolik.html
+    branches: [main]
   workflow_dispatch: {}
 
 permissions:
