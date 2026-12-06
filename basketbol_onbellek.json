@@ -142,9 +142,9 @@
   "round": "",
   "home": "Fenerbahçe Tarfin",
   "away": "Trabzonspor",
-  "home_score": null,
-  "away_score": null,
-  "state": "pre",
+  "home_score": 105,
+  "away_score": 74,
+  "state": "post",
   "venue": "Ülker Spor ve Etkinlik Salonu",
   "place": "İstanbul",
   "url": "https://www.mackolik.com/basketbol/mac/fenerbah%C3%A7e-tarfin-vs-trabzonspor/e7kmwiswl7o55jghpezdsv40k"
