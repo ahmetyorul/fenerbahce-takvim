@@ -181,8 +181,8 @@
  },
  {
   "uid": "mk-enzvke3ewrrcc4esl6m92yxw4@fenerbahce-ics",
-  "start": "2026-12-26T00:00:00+00:00",
-  "time_known": false,
+  "start": "2026-12-26T10:00:00+00:00",
+  "time_known": true,
   "competition": "Basketbol Süper Ligi",
   "round": "",
   "home": "Yukatel Denizli Basket",
@@ -196,8 +196,8 @@
  },
  {
   "uid": "mk-ep63tha7r3i05l8hpqw5pej9w@fenerbahce-ics",
-  "start": "2027-01-02T00:00:00+00:00",
-  "time_known": false,
+  "start": "2027-01-02T12:30:00+00:00",
+  "time_known": true,
   "competition": "Basketbol Süper Ligi",
   "round": "",
   "home": "Fenerbahçe Tarfin",
@@ -211,8 +211,8 @@
  },
  {
   "uid": "mk-exajhfr3s67oq58aw9hpg7k7o@fenerbahce-ics",
-  "start": "2027-01-09T00:00:00+00:00",
-  "time_known": false,
+  "start": "2027-01-09T17:30:00+00:00",
+  "time_known": true,
   "competition": "Basketbol Süper Ligi",
   "round": "",
   "home": "Esenler Erokspor",
