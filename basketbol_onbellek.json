@@ -172,9 +172,9 @@
   "round": "",
   "home": "Fenerbahçe Tarfin",
   "away": "Türk Telekom",
-  "home_score": 72,
-  "away_score": 70,
-  "state": "post",
+  "home_score": null,
+  "away_score": null,
+  "state": "pre",
   "venue": "Ülker Spor ve Etkinlik Salonu",
   "place": "İstanbul",
   "url": "https://www.mackolik.com/basketbol/mac/fenerbah%C3%A7e-tarfin-vs-t%C3%BCrk-telekom/egdtssv8w03ji4w41d6l2entg"
