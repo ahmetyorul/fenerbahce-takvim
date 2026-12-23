@@ -50,4 +50,53 @@ Mac'te **Takvim → Dosya → Yeni Takvim Aboneliği…** yolunu kullanın. "Oto
 
 ## Sonra
 - Hiçbir şey yapmanıza gerek yok. Skorlar, saat değişiklikleri ve yeni maçlar kendiliğinden gelir.
-- Futbolda Türkiye Kupası maçları otomatik gelmez. Bu maçları `futbol_maclar.json` dosyasına elle eklemeniz gerekir.
+- Türkiye Kupası ve Süper Kupa maçları iPhone kestirmesiyle gelir (en alttaki bölüm).
+
+## Basketbol Süper Ligi için iPhone kestirmesi
+
+Mackolik, GitHub'ın sunucularından gelen istekleri engelliyor. Bu yüzden sayfayı iPhone okur ve GitHub'a gönderir. GitHub da `mackolik.html` dosyası geldiğinde takvimi hemen günceller.
+
+### A. GitHub'da erişim anahtarı (token) oluşturun
+1. GitHub'da sağ üstteki profil resminize tıklayın ve **Settings → Developer settings → Personal access tokens → Fine-grained tokens → Generate new token** yolunu izleyin.
+2. Ayarları şöyle yapın:
+   - **Token name:** `iphone-mackolik`
+   - **Expiration:** 1 yıl
+3. **Repository access** bölümünde **Only select repositories** seçin ve `fenerbahce-takvim` reposunu seçin.
+4. **Permissions → Repository permissions → Contents** ayarını **Read and write** yapın.
+5. **Generate token**'a basın ve çıkan `github_pat_...` ile başlayan anahtarı kopyalayın. Bu anahtar bir daha gösterilmez.
+
+### B. Kestirmeyi oluşturun (Kestirmeler uygulaması → +)
+Kestirmeye sırayla şu 5 eylemi ekleyin:
+1. **URL'nin İçeriğini Al:** Adres olarak `https://www.mackolik.com/basketbol/takim/fenerbah%C3%A7e-tarfin/ma%C3%A7lar/ed2r3ymxmshlhiq6nzjrawsb2` girin.
+2. **Base64 Kodla:** Seçeneklerde **Satır Sonları: Yok** seçin.
+3. **URL'nin İçeriğini Al:**
+   - Adres: `https://api.github.com/repos/KULLANICIADI/fenerbahce-takvim/contents/mackolik.html`
+   - Yöntem: **GET**
+   - Başlıklar: `Authorization` = `Bearer github_pat_...`, `Accept` = `application/vnd.github+json`
+4. **Sözlük Değerini Al:** Anahtar olarak `sha` yazın.
+5. **URL'nin İçeriğini Al:**
+   - Adres: 3. adımdakiyle aynı
+   - Yöntem: **PUT**
+   - Başlıklar: 3. adımdakiyle aynı
+   - İstek Gövdesi: **JSON**
+   - Alanlar:
+     - `message` (Metin): `Mackolik güncellendi`
+     - `content` (Metin): 2. adımın sonucu (**Base64 Kodlanmış**)
+     - `sha` (Metin): 4. adımın sonucu (**Sözlük Değeri**)
+
+Kestirmeye `Mackolik → GitHub` adını verin ve bir kez ▶︎ ile çalıştırın. Ardından GitHub'da **Actions** sekmesinde yeni bir çalışma başlamış olmalı.
+
+### C. Otomatik çalıştırın
+1. Kestirmeler uygulamasında **Otomasyon → + → Günün Saati** yolunu izleyin.
+2. Saati seçin ve tekrarı **Her Gün** yapın.
+3. **Hemen Çalıştır** seçeneğini seçin ve **Çalıştırıldığında Bildir** seçeneğini kapatın.
+4. Kestirme olarak `Mackolik → GitHub`'ı seçin.
+5. Bu otomasyonu günde birkaç saat için tekrarlayın, örneğin 12:00, 18:00, 21:00 ve 23:30. Maç akşamları ek saatler de koyabilirsiniz.
+
+## Futbol kupa maçları için ikinci kestirme (Türkiye Kupası, Süper Kupa)
+1. `mackolik_futbol.html` dosyasını repoya yükleyin.
+2. `Mackolik GitHub` kestirmesini çoğaltın (**Duplizieren**) ve kopyaya `Mackolik Futbol` adını verin.
+3. Kopyada üç adresi değiştirin:
+   - 1. eylem: `https://www.mackolik.com/takim/fenerbah%C3%A7e/ma%C3%A7lar/8lroq0cbhdxj8124qtxwrhvmm`
+   - 3. ve 5. eylem: `https://api.github.com/repos/KULLANICIADI/fenerbahce-takvim/contents/mackolik_futbol.html`
+4. İlk kestirmenin (`Mackolik GitHub`) en sonuna **Kurzbefehl ausführen** eylemini ekleyip `Mackolik Futbol`'u seçin. Böylece mevcut otomasyonlar ikisini de çalıştırır.
