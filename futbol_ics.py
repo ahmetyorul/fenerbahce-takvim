@@ -4,13 +4,17 @@
 Veri: ESPN'in herkese açık takvim JSON'u (geçmiş skorlar + ileri fikstür).
 fenerbahce.org/fikstur Cloudflare korumasında olduğu için bir sunucudan
 otomatik okunamıyor; saatler resmî siteyle karşılaştırılıp doğrulandı.
-ESPN'de olmayan maçlar (ör. Türkiye Kupası) futbol_maclar.json'a elle eklenir.
+ESPN'de olmayan Türkiye Kupası ve Süper Kupa maçları Mackolik'ten okunur: önce
+doğrudan, engellenirse iPhone kestirmesinin gönderdiği mackolik_futbol.html'den.
+Hiçbirinde olmayan maçlar futbol_maclar.json'a elle eklenebilir.
 
 Kullanım:  python3 futbol_ics.py [çıktı.ics]
 Yalnızca Python standart kütüphanesi kullanılır.
 """
+import html
 import json
 import os
+import re
 import sys
 import urllib.request
 from datetime import datetime, timedelta, timezone
@@ -24,6 +28,15 @@ INCLUDE_FRIENDLIES = False  # hazırlık maçları da görünsün istenirse True
 MATCH_LENGTH = timedelta(hours=2)
 HERE = os.path.dirname(os.path.abspath(__file__))
 EXTRA_FILE = os.path.join(HERE, "futbol_maclar.json")
+PAGE_FILE = os.path.join(HERE, "mackolik_futbol.html")
+MACKOLIK_URL = "https://www.mackolik.com/takim/fenerbah%C3%A7e/ma%C3%A7lar/8lroq0cbhdxj8124qtxwrhvmm"
+MACKOLIK_CUPS = ("Ziraat Türkiye Kupası", "Turkcell Süper Kupa")
+HOME_VENUE = ("Chobani Stadyumu Fenerbahçe Şükrü Saracoğlu Spor Kompleksi", "İstanbul")
+# Mackolik listesinde tur/stat yok; açıklananlar: maç kodu -> (tur, stat, şehir)
+CUP_DETAILS = {
+    "c2rw7zfh4ul757hbgddztibys": ("5. Tur",) + HOME_VENUE,
+    "3px4cadcy5wdkl1yme8l062hg": ("Yarı Final", "ISONEM Park", "İzmir"),
+}
 
 TEAMS = {
     "Fenerbahce": "Fenerbahçe", "Besiktas": "Beşiktaş", "Galatasaray": "Galatasaray",
@@ -131,6 +144,63 @@ def parse_espn(event):
     }
 
 
+def mackolik_cups(page):
+    txt = lambda x: html.unescape(re.sub(r"<[^>]+>", "", x)).strip()
+    rows = re.split(r'<tr class="p0c-team-matches__row', page)[1:]
+    if not rows:
+        raise ValueError("sayfada maç listesi yok")
+    out, league = [], None
+    for row in rows:
+        m = re.search(r'p0c-team-matches__league-link"[^>]*>(.*?)</a>', row, re.S)
+        if m:
+            league = txt(m.group(1))
+            continue
+        ts = re.search(r'data-start-timestamp="(\d+)"', row)
+        names = [txt(x) for x in re.findall(r'team-full-name">(.*?)</span>', row, re.S)]
+        if league not in MACKOLIK_CUPS or not ts or len(names) != 2:
+            continue
+        scores = [txt(x) for x in re.findall(r'p0c-team-matches__score">(.*?)</span>', row, re.S)]
+        has_score = len(scores) == 2 and all(x.isdigit() for x in scores)
+        button = re.search(r"p0c-team-matches__button--(win|lose|draw)", row)
+        link = re.search(r'href="(https://www\.mackolik\.com/mac/[^"]+)"', row)
+        match_id = link.group(1).rstrip("/").rsplit("/", 1)[-1] if link else ts.group(1)
+        start = datetime.fromtimestamp(int(ts.group(1)), timezone.utc)
+        local = start.astimezone(ZoneInfo("Europe/Istanbul"))
+        time_known = (local.hour, local.minute) != (3, 0)
+        if not time_known:  # saat belli değil: geçici olarak 20:00 Almanya
+            start = datetime(local.year, local.month, local.day, 20, tzinfo=ZoneInfo("Europe/Berlin"))
+        default = HOME_VENUE if names[0] == "Fenerbahçe" and "Türkiye" in league else (None, None)
+        round_name, venue, city = CUP_DETAILS.get(match_id, ("",) + default)
+        out.append({
+            "uid": f"mk-{match_id}@fenerbahce-ics", "start": start, "time_confirmed": time_known,
+            "competition": league, "round": round_name, "home": names[0], "away": names[1],
+            "home_score": scores[0] if has_score else None,
+            "away_score": scores[1] if has_score else None,
+            "home_pens": None, "away_pens": None,
+            "result": {"win": "G", "draw": "B", "lose": "M"}[button.group(1)] if button else None,
+            "state": "post" if button and has_score else "in" if has_score else "pre",
+            "status_text": "Oynanıyor" if has_score and not button else "",
+            "postponed": False, "note": "", "venue": venue, "city": city, "country": None,
+            "url": link.group(1) if link else "",
+        })
+    return out
+
+
+def load_cups():
+    try:
+        req = urllib.request.Request(MACKOLIK_URL, headers={"User-Agent": "Mozilla/5.0 (fenerbahce-ics)"})
+        with urllib.request.urlopen(req, timeout=30) as r:
+            return mackolik_cups(r.read().decode("utf-8"))
+    except Exception as e:
+        print(f"Mackolik doğrudan okunamadı ({e}); iPhone'dan gelen sayfa kullanılıyor.")
+    try:
+        with open(PAGE_FILE, encoding="utf-8") as f:
+            return mackolik_cups(f.read())
+    except Exception as e:
+        print(f"Uyarı: kupa maçları okunamadı: {e}")
+        return []
+
+
 def load_extra():
     """futbol_maclar.json: ESPN'de olmayan maçlar. Örnek alanlar için dosyaya bakın."""
     if not os.path.exists(EXTRA_FILE):
@@ -173,7 +243,8 @@ def build_event(m, stamp):
         if m.get("home_pens") is not None:
             h, a = int(m["home_pens"]), int(m["away_pens"])
         fb_home = m["home"] == "Fenerbahçe"
-        fb_won = "G" if (h > a if fb_home else a > h) else ("B" if h == a else "M")
+        fb_won = m.get("result") or (
+            "G" if (h > a if fb_home else a > h) else ("B" if h == a else "M"))
     icon = {"G": "✅", "B": "🟰", "M": "❌"}.get(fb_won, "⚽")
     summary = f"{icon} {title}"
 
@@ -222,7 +293,10 @@ def main(out_path):
         for e in fetch(url).get("events", []):
             events[e["id"]] = e
     matches = [m for m in (parse_espn(e) for e in events.values()) if m]
-    matches += load_extra()
+    # Aynı gün aynı maç başka kaynakta varsa iki kez ekleme (takım günde bir maç oynar)
+    for extra in (load_cups(), load_extra()):
+        days = {m["start"].astimezone(timezone.utc).date() for m in matches}
+        matches += [m for m in extra if m["start"].astimezone(timezone.utc).date() not in days]
     matches = [m for m in matches if SEASON_START <= m["start"] <= SEASON_END]
     matches.sort(key=lambda m: m["start"])
     if not matches:
@@ -242,7 +316,6 @@ def main(out_path):
     cal.append("END:VCALENDAR")
     data = "\r\n".join(fold(l) for l in cal) + "\r\n"
     # Maç bilgisi değişmediyse dosyaya dokunma (gereksiz commit/yenileme olmasın)
-    import re
     norm = lambda t: re.sub(r"(DTSTAMP|LAST-MODIFIED):\d{8}T\d{6}Z", r"\1:X", t)
     if os.path.exists(out_path):
         with open(out_path, encoding="utf-8", newline="") as f:
